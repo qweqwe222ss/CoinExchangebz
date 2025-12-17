@@ -1,0 +1,1100 @@
+<resources>
+<!--越南语-->
+
+    <string name="app_name">BIZZAN</string>
+    <string name="cancle">Hủy bỏ</string>
+    <string name="confirm">Đảm bảo</string>
+    <string name="back">trở lại</string>
+    <string name="unknown_error">sai lầm không xác định</string>
+    <string name="no_network">Hiện không có mạng</string>
+    <string name="parse_error">Phân tích cú pháp ngoại lệ</string>
+    <string name="login_invalid">Đăng nhập không hợp lệ, vui lòng đăng nhập lại!</string>
+    <string name="no_data">Không có dữ liệu</string>
+    <string name="submit">Gửi đi</string>
+    <string name="exit_again">nhấn một lần nữa để thoát</string>
+    <string name="name">Tên</string>
+    <string name="new_pwd">mật khẩu mới</string>
+    <string name="new_pwd_shuru_signup">Vui lòng nhập mật khẩu (kết hợp số và chữ cái lớn hơn 6 chữ số)</string>
+    <string name="new_pwd2_shuru">Vui lòng nhập lại mật khẩu</string>
+    <string name="photograph">ảnh chụp</string>
+    <string name="success">thành công</string>
+    <string name="save">cứu</string>
+
+
+    <string name="Start_downloading">Bắt đầu tải xuống ... vui lòng đợi</string>
+    <string name="more">Hơn</string>
+    <string name="index">mục lục</string>
+    <string name="hide">giấu</string>
+    <string name="main">Hình ảnh chính</string>
+    <string name="child">Hình bên</string>
+    <string name="delete">xóa bỏ</string>
+
+    <!--权限-->
+    <string name="camera_permission">Quyền không khả dụng, vui lòng bật quyền đối với máy ảnh</string>
+    <string name="storage_permission">Quyền không khả dụng, vui lòng bật quyền lưu trữ</string>
+    <string name="password_realname">Vui lòng thiết lập mật khẩu quỹ và xác thực tên thật trước</string>
+    <string name="binding_phone_first">Vui lòng liên kết số điện thoại của bạn trước</string>
+    <string name="realname">Vui lòng truy cập xác thực tên thật</string>
+    <string name="shangjia">Vui lòng đến người bán để xác minh</string>
+    <string name="tishi">Vui lòng điền đầy đủ thông tin hoặc chọn lại ảnh</string>
+
+    <!--异常-->
+    <string name="library_file_exception">Tệp thư viện trả về bất thường</string>
+    <string name="Incomplete_information">Thông tin chưa hoàn tất</string>
+    <string name="xieyi">Bỏ chọn để đồng ý với thỏa thuận người dùng</string>
+    <string name="empty_address">Dữ liệu sai, địa chỉ trống</string>
+    <string name="order_details_failed">Không lấy được chi tiết đơn đặt hàng và đang yêu cầu lại</string>
+    <string name="No_qrcode">Địa chỉ mã QR chưa được đặt</string>
+    <string name="No_ads">Không lấy được thông tin quảng cáo, đang lấy lại!</string>
+    <!--<string name="pwd_no_standard_tip">至少一个字母和数字6-20位</string>-->
+
+
+    <!--绑定手机号-->
+    <string name="nationality">Quốc tịch</string>
+    <string name="china">Trung Quốc</string>
+    <string name="start_bind">Bắt đầu ràng buộc</string>
+
+    <!--地区选择-->
+    <string name="egional_selection">Lựa chọn khu vực</string>
+
+    <!--修改手机号-->
+    <string name="change_phone_num">Sửa đổi số điện thoại di động</string>
+    <string name="changeBindPhoneNum">Sửa đổi số điện thoại di động bị ràng buộc</string>
+    <string name="changeBindPhoneNumTip">Bạn đang sửa đổi số điện thoại di động liên kết với tài khoản của mình, vui lòng thực hiện xác minh danh tính</string>
+    <string name="receivePhoneCode">Điện thoại ban đầu có thể chấp nhận mã xác minh</string>
+    <string name="unReceivePhoneCode">Điện thoại ban đầu không thể chấp nhận mã xác minh</string>
+    <string name="unReceivePhoneCodeTip">Số điện thoại di động ban đầu không thể nhận mã xác minh, vui lòng liên hệ với bộ phận dịch vụ khách hàng để sửa đổi ràng buộc</string>
+    <string name="handsetTailNumber">Số điện thoại</string>
+    <string name="receiveMessageCode">Đã nhận được mã xác minh SMS</string>
+
+
+    <!--修改登录密码-->
+    <string name="changeLoginPassword">Thay đổi mật khẩu đăng nhập</string>
+    <string name="changeLoginPasswordTip1">Bạn đã ràng buộc số điện thoại di động của mình</string>
+    <string name="changeLoginPasswordTip2">Vui lòng đăng nhập lại nếu sửa đổi thành công</string>
+    <string name="oldLoginPassword">Mật khẩu đăng nhập cũ</string>
+    <string name="newLoginPassword">Mật khẩu đăng nhập mới</string>
+    <string name="certainPassword">Xác nhận mật khẩu</string>
+
+    <!--设置 修改资金密码-->
+    <string name="setMoneyPassword">Đặt mật khẩu quỹ</string>
+    <string name="setMoneyPasswordTip">Bạn đang thay đổi mật khẩu quỹ</string>
+    <string name="changeMoneyPassword">Thay đổi mật khẩu quỹ</string>
+    <string name="oldMoneyPassword">Mật khẩu quỹ cũ</string>
+    <string name="newMoneyPassword">Mật khẩu quỹ mới</string>
+    <string name="certainMoneyPassword">Xác nhận mật khẩu quỹ</string>
+
+    <!--身份认证-->
+    <string name="IdCardNumber">mã số</string>
+    <string name="Upload_success">Tải lên thành công</string>
+
+
+    <!--主页-->
+    <string name="home">trang đầu</string>
+    <string name="market">Báo giá</string>
+    <string name="transaction">buôn bán</string>
+
+    <string name="fabi2">Giao dịch tiền tệ Fiat</string>
+    <string name="account">của tôi</string>
+    <string name="four_danjia">đơn giá</string>
+
+    <string name="dz_time">Thời gian đến</string>
+    <string name="star_time">Thời gian bắt đầu</string>
+    <string name="end_time">Thời gian kết thúc</string>
+    <string name="jiaoyi_dui">Cặp giao dịch</string>
+    <string name="jiaoyi_fangxiang">phương hướng</string>
+    <string name="jiaoyi_weituoliang">Số tiền ủy thác</string>
+    <string name="jiaoyi_yichengjiao">Thỏa thuận xong</string>
+    <string name="jiaoyi_shouxufei">Phí xử lý</string>
+    <string name="login_view">Có thể xem sau khi đăng nhập</string>
+    <string name="login_assets">Tổng tài sản (tương đương USDT)</string>
+
+    <!--行情-->
+    <string name="input_search">Vui lòng nhập từ khóa để tìm kiếm</string>
+
+    <!--我的-->
+    <string name="not_logged_in">Chưa đăng nhập</string>
+    <string name="welcome_to">Chào mừng đến với bizzan.com</string>
+    <string name="my_order">Đơn hàng của tôi</string>
+    <string name="my_ads">Quảng cáo của tôi</string>
+    <string name="my_message">Tin tức nền tảng</string>
+    <string name="my_entrust">Hoa hồng của tôi</string>
+    <string name="history_trust">Hoa hồng lịch sử</string>
+    <string name="my_credit">Xác thực</string>
+
+    <string name="my_version">cập nhật phiên bản mới</string>
+    <string name="has_new_version">Phiên bản mới được tìm thấy</string>
+    <string name="my_language">Chuyển đổi ngôn ngữ</string>
+    <string name="my_setting">Đặt trung tâm</string>
+    <string name="balance">Tổng tài sản (tính bằng USDT)</string>
+    <string name="balance_1">quản lý tài sản</string>
+    <string name="balance_2">Tài sản của tôi</string>
+    <string name="balance_3">Doanh thu tai sản</string>
+    <string name="my_fabi">Quản lý tiền tệ hợp pháp</string>
+    <string name="logout_confirm">Bạn có chắc chắn bạn muốn thoát?</string>
+    <string name="logout_current_account">Đăng xuất khỏi tài khoản hiện tại</string>
+
+    <!-- C2C交易(承兑商版) -->
+    <string name="ctc_title">Giao dịch tiền tệ Fiat</string>
+    <string name="ctc_buy_amount_tips">Vui lòng nhập số lượng cần mua</string>
+    <string name="ctc_amount_tips">Vui lòng nhập một số từ 50 đến 50000</string>
+    <string name="ctc_sell_amount_tips">Vui lòng nhập số lượng bán</string>
+
+    <!-- 平台消息-->
+    <string name="message_details">sự thông báo</string>
+
+
+    <!-- 我的推广-->
+    <string name="remark">Bản ghi nhớ (Memo)</string>
+
+
+    <!-- 订单申诉-->
+    <string name="order_appeal">Kháng nghị đơn hàng</string>
+    <string name="appealTip">Chúng tôi sẽ xử lý yêu cầu kháng nghị của bạn trong thời gian sớm nhất có thể, hãy kiên nhẫn</string>
+    <string name="appealTip2">Vui lòng mô tả ngắn gọn lý do bạn kháng nghị (trong vòng 300 từ)</string>
+
+    <!-- 聊天-->
+    <string name="chat">Tán gẫu</string>
+    <string name="send_chat">gửi</string>
+    <string name="recently">chỉ cần</string>
+
+    <!-- 委托-->
+    <string name="item_buy">Mua</string>
+    <string name="item_sell">Bán</string>
+    <string name="lishi">Môn lịch sử</string>
+    <string name="current_trust">Hoa hồng hiện tại</string>
+
+    <string name="undone">Đã thu hồi</string>
+    <string name="traded_trade">Thỏa thuận xong</string>
+    <string name="trading">trong giao dịch</string>
+    <string name="trust_detail">Chi tiết giao dịch</string>
+    <string name="item_time">thời gian</string>
+    <string name="item_cost">giá niêm yết</string>
+    <string name="item_number">Số tiền ủy thác</string>
+    <string name="item_charge">Phí xử lý</string>
+    <string name="all">tất cả</string>
+    <string name="text_buy">Mua trong</string>
+    <string name="text_buy_one">Mua</string>
+    <string name="text_sale">Bán</string>
+    <string name="text_price">giá</string>
+    <string name="text_number">số lượng</string>
+    <string name="text_number2">số lượng:</string>
+    <string name="text_entrust">Số tiền ủy thác</string>
+    <string name="text_xian_login">vui lòng đăng nhập trước</string>
+    <string name="text_login_disabled">Thông tin đăng nhập không hợp lệ, vui lòng đăng nhập lại!</string>
+    <string name="text_pan">Điểm chấp</string>
+    <string name="login_entity">Vui lòng đăng nhập / đăng ký trước</string>
+    <string name="text_entity">Không có dữ liệu</string>
+    <string name="text_enter_price">Vui lòng nhập giá</string>
+
+    <string name="text_best_price">Mua với giá tốt nhất</string>
+    <string name="text_best_sale">Bán với giá tốt nhất</string>
+    <string name="text_best_prices">Giá tốt nhất</string>
+    <string name="text_used">Có sẵn</string>
+    <string name="text_sell_one">bán</string>
+    <string name="text_sell_two">Bán</string>
+    <string name="text_volume">Âm lượng</string>
+    <string name="text_average_price">Giá giao dịch trung bình</string>
+    <string name="text_entrust_num">Số tiền ủy thác</string>
+    <string name="text_total_deal">Tổng doanh thu</string>
+    <string name="text_total_entrust">Tổng hoa hồng</string>
+    <string name="text_turnover">Số tiền giao dịch</string>
+    <string name="text_24_change">24H khối lượng</string>
+    <string name="text_actual_deal">Thỏa thuận xong</string>
+    <string name="marketPrice">Giá thị trường</string>
+
+    <string-array name="text_type">
+        <item>Giới hạn đơn hàng</item>
+        <item>Đặt hàng ở siêu thị</item>
+    </string-array>
+    <string-array name="text_type_array">
+        <item>hủy lựa chọn</item>
+        <item>Giới hạn đơn hàng</item>
+        <item>Đặt hàng ở siêu thị</item>
+    </string-array>
+    <string-array name="text_type_param">
+        <item>hủy lựa chọn</item>
+        <item>LIMIT_PRICE</item>
+        <item>GIÁ THỊ TRƯỜNG</item>
+    </string-array>
+    <string-array name="text_direction">
+        <item>hủy lựa chọn</item>
+        <item>Mua</item>
+        <item>Bán</item>
+    </string-array>
+    <string name="bhb_deduct">Sử dụng BHB để khấu trừ phí xử lý</string>
+    <string name="dialog_cancel">Không được dùng</string>
+    <string name="dialog_confirm">sử dụng</string>
+
+    <!-- 撤销-->
+    <string name="text_repeal">Thu hồi</string>
+    <string name="text_wei_price">Giá hoa hồng</string>
+    <string name="dialog_one_title">Xác nhận việc hủy đơn hàng</string>
+    <string name="dialog_one_one">Bạn có xác nhận việc hủy đơn hàng không?</string>
+    <string name="dialog_one_two">Hủy đơn hàng</string>
+    <string name="dialog_one_cancel">Hủy bỏ</string>
+    <string name="dialog_msg_one">Giá hoa hồng:</string>
+    <string name="dialog_msg_two">Tổng hoa hồng:</string>
+    <string name="dialog_msg_three">Số tiền ủy thác:</string>
+    <string name="dialog_msg_four">thể loại:</string>
+    <string name="dialog_sure">Đảm bảo</string>
+    <string name="dialog_two_title_buy">Hoa hồng mua</string>
+    <string name="dialog_two_title_sell">Ký gửi bán</string>
+    <string name="dialog_three_title">Xác nhận đơn hàng</string>
+    <string name="dialog_three_one">giá</string>
+    <string name="dialog_three_two">Số lượng mua</string>
+    <string name="dialog_three_three">Tổng số lần mua</string>
+    <string name="dialog_three_ones">giá bán</string>
+    <string name="dialog_three_twos">Số lượng bán</string>
+    <string name="dialog_three_threes">Tổng doanh thu</string>
+    <string name="dialog_three_msg">Nhắc nhở: Vui lòng xác nhận giá trước khi đặt hàng, sau khi đặt hàng, tiền cho giao dịch này sẽ bị giam giữ, các bạn cứ yên tâm mua hàng.</string>
+    <!--K线图 收藏 -->
+    <string name="text_add_favorite">Thêm tùy chọn</string>
+    <string name="text_add_fail">thêm không thành công</string>
+    <string name="text_add_success">Thêm thành công</string>
+    <string name="text_collected">thu thập</string>
+    <string name="text_cancel_fail">Hủy không thành công</string>
+    <string name="text_cancel_success">Hủy thành công</string>
+
+    <!--我的订单-->
+    <string name="order_done">hoàn thành</string>
+
+    <!--订单详情-->
+    <string name="orderdetail">chi tiết đặt hàng</string>
+    <string name="contact_with_me">Liên hệ với tôi</string>
+    <string name="order_status">Tình trạng đặt hàng</string>
+    <string name="Payment_countdown">Đếm ngược thanh toán</string>
+    <string name="order_information">thông tin đặt hàng</string>
+    <string name="Transaction_object">Đối tác thương mại</string>
+    <string name="Order_number">Số đơn hàng</string>
+    <string name="transaction_price">Giá giao dịch</string>
+    <string name="transactions_Number">Số lượng giao dịch</string>
+    <string name="Trading_time">giờ giao dịch</string>
+    <string name="Transaction_amount">Số tiền giao dịch</string>
+    <string name="payment_information">Thông tin thanh toán</string>
+    <string name="paymentTip">Người dùng chưa thêm tài khoản Alipay</string>
+    <string name="paymentTip2">Người dùng chưa thêm tài khoản WeChat</string>
+    <string name="paymentTip3">Người dùng chưa thêm tài khoản thẻ ngân hàng</string>
+    <string name="order_release">Ra lệnh</string>
+    <string name="Payment_done">Giao dịch hoàn tất</string>
+    <string name="Cancel_order">hủy đơn hàng</string>
+    <string name="paymentTip4">Có câu hỏi về đơn đặt hàng này?</string>
+    <string name="paymentTip5">Nhấp vào tôi để khiếu nại</string>
+    <string name="Download_failed">tải xuống không thành công</string>
+    <string name="paymentTip6">Vui lòng nhập mật khẩu giao dịch</string>
+    <string name="Warm_prompt">Lời khuyên</string>
+    <string name="paymentTip7">Bạn sắp hủy đơn đặt hàng này. Bạn có muốn tiếp tục không?</string>
+    <string name="paymentTip8">Bạn có chắc là bạn đã thanh toán?</string>
+    <string name="paymentTip9">Bạn sắp kháng nghị đơn đặt hàng. Bạn có muốn tiếp tục không?</string>
+    <string name="paymentTip10">tiếp tục</string>
+
+    <!--C2c-->
+    <string name="text_buy_coin">Mua trong</string>
+    <string name="text_sale_coin">Bán</string>
+    <string name="text_no_order">Không có dữ liệu…</string>
+    <string name="text_chu_sho">bán</string>
+    <string name="text_gou_mai">Mua</string>
+    <string name="text_much_buy">Tôi cần mua bao nhiêu?</string>
+    <string name="text_much_sale">Tôi cần bán bao nhiêu?</string>
+    <string name="text_to_login">Để đăng nhập</string>
+    <string name="text_deal_num">Số lượng giao dịch </string>
+    <string name="text_surplus_num">số lượng còn lại </string>
+    <string name="text_quota">Giới hạn</string>
+    <string name="text_quota2">Hạn ngạch:</string>
+    <string name="text_app_rate">Tỷ lệ thuận lợi</string>
+
+    <string name="text_deal_his">Các giao dịch lịch sử</string>
+    <string name="text_ad_mes">Thông điệp quảng cáo:</string>
+    <string name="text_warn">Nhắc nhở giao dịch</string>
+    <string name="text_warn_one">1. Vui lòng tìm hiểu thêm về thông tin giao dịch của người bán trước khi giao dịch.</string>
+    <string name="text_warn_two">2. Vui lòng giao tiếp thông qua nền tảng và lưu giữ các bản ghi trò chuyện có liên quan.</string>
+    <string name="text_warn_three">3. Nếu bạn gặp phải tranh chấp giao dịch, vui lòng giúp giải quyết vấn đề thông qua góc trên bên phải của trang của nền tảng.</string>
+
+    <!--发布购买广告-->
+    <string name="text_ad_change">Chỉnh sửa quảng cáo</string>
+    <string name="text_change">Ôn lại</string>
+    <string name="text_ad_title">Đăng quảng cáo mua hàng</string>
+    <string name="text_ad_titles">Quảng cáo để bán</string>
+    <string name="text_ad_select">xin vui lòng chọn</string>
+    <string name="text_ad_bi">Chọn đơn vị tiền tệ</string>
+    <string name="text_ad_place">địa điểm</string>
+    <string name="text_ad_type">Loại tiền tệ</string>
+    <string name="text_ad_guo">Lựa chọn tự động dựa trên quốc gia</string>
+    <string name="text_ad_price_type">Loại giá</string>
+    <string name="text_ad_price_one">Giá cố định</string>
+    <string name="text_ad_price_two">Giá thời gian thực</string>
+    <string name="text_ad_yi_jia">Phần thưởng</string>
+    <string name="text_ad_yi_one">Dưới mức giá cố định, không cần nhập phí bảo hiểm</string>
+    <string name="text_ad_yi_two">Tỷ lệ lan tỏa dựa trên giá thị trường</string>
+    <string name="text_ad_jiao_yi">Giá giao dịch</string>
+    <string name="text_ad_jiao_one">Vui lòng nhập giá giao dịch</string>
+    <string name="text_ad_jiao_two">Tính toán tự động dựa trên giá thị trường và phí bảo hiểm</string>
+    <string name="text_ad_min">Số tiền tối thiểu</string>
+    <string name="text_ad_min_msg">Hạn mức tối thiểu cho mỗi giao dịch</string>
+    <string name="text_ad_max">Số tiền tối đa</string>
+    <string name="text_ad_max_msg">Giới hạn tối đa cho mỗi giao dịch</string>
+    <string name="text_ad_buy_num">Số lượng mua</string>
+    <string name="text_ad_sell_num">Số lượng bán</string>
+    <string name="text_ad_buy_num_msg">Số lượng giao dịch</string>
+    <string name="text_ad_shou">phương thức thanh toán</string>
+    <string name="text_ad_fu_time">hết hạn trả lương</string>
+    <string name="text_ad_fu_hint">Vui lòng chọn thời hạn thanh toán</string>
+    <string name="text_ad_minu">phút</string>
+    <string name="text_ad_money">Mật khẩu quỹ</string>
+    <string name="text_ad_money_hint">Vui lòng nhập mật khẩu quỹ</string>
+    <string name="text_ad_hui_fu">Có trả lời tự động không</string>
+    <string name="text_ad_y">Đúng</string>
+    <string name="text_ad_n">không</string>
+    <string name="text_ad_zi_dong">Nội dung trả lời tự động</string>
+    <string name="text_ad_zi_dong_hint">Vui lòng nhập nội dung trả lời tự động</string>
+    <string name="text_ad">Thông điệp quảng cáo</string>
+    <string name="text_ad_hint">Vui lòng nhập thông báo quảng cáo</string>
+    <string name="text_fa_bu">phóng thích</string>
+    <string name="text_ad_fu_kuan">Vui lòng chọn phương thức thanh toán</string>
+
+    <string name="text_ad_entity">Thông tin quảng cáo không đầy đủ!</string>
+    <string name="minLimitTip">Số tiền tối thiểu không được dưới 100CNY</string>
+    <string name="maxLimitTip">Số tiền tối đa không được cao hơn</string>
+    <!--安全中心-->
+    <string name="gesturesPassword">Mật khẩu cử chỉ</string>
+    <string name="gesturesPassThirdPartTip6">Ít nhất bốn điểm được kết nối, vui lòng nhập lại</string>
+    <string name="gesturesPassThirdPartTip7">Vui lòng vẽ lại mật khẩu cử chỉ</string>
+    <string name="set_up_success">Đặt thành công</string>
+    <string name="Abolish_success">Hủy thành công</string>
+    <string name="Password_error">sai mật khẩu</string>
+
+    <!--设置-->
+    <string name="language">cài đặt ngôn ngữ</string>
+    <string name="feed_back">Phản hồi</string>
+    <string name="about_us">về chúng tôi</string>
+    <string name="simplifiedChinese">Tiếng Trung giản thể</string>
+    <string name="Japanese">tiếng Nhật</string>
+    <string name="versionUpdateTip">Không có phiên bản mới nhất, không cần cập nhật</string>
+    <string name="versionUpdateTip2">Bạn có muốn bắt đầu cập nhật ngay bây giờ không?</string>
+    <string name="versionUpdateTip3">Địa chỉ tải xuống không tồn tại!</string>
+    <string name="versionUpdateTip4">tải xuống</string>
+    <string name="versionUpdateTip5">Đang tải xuống ...</string>
+    <string name="yes">Đúng</string>
+    <string name="no">không</string>
+    <!--关于我们-->
+    <string name="gongsijianjie">Hồ sơ công ty</string>
+    <string name="weixinkefu">Dịch vụ khách hàng WeChat</string>
+
+    <string name="kefu">dịch vụ khách hàng</string>
+
+    <!--切换用户-->
+
+    <!--意见反馈-->
+    <string name="feed_message">Ý kiến ​​của bạn rất quan trọng đối với chúng tôi!</string>
+    <string name="feed_et_hint">Để lại ý kiến ​​quý giá của bạn để giúp chúng tôi làm tốt hơn!</string>
+    <string name="feed_et_number_email">Số điện thoại di động / email (không bắt buộc)</string>
+
+    <!--钱包管理-->
+    <string name="detail">Chi tiết</string>
+    <string name="searchAssets">Tìm kiếm tài sản</string>
+    <string name="hidden0Currency">Xu ẩn dưới dạng 0</string>
+    <string name="notRaiseMoneyTip">Nền tảng không hỗ trợ gửi và rút tiền</string>
+    <string name="availableCoin">Có sẵn</string>
+    <string name="freezeCoin">Đông cứng</string>
+    <string name="suocang">Được phóng thích</string>
+    <string name="mentionMoney">Rút</string>
+    <string name="chargeMoney">Nạp điện</string>
+    <string name="matchMoney">đôi</string>
+    <string name="activityexchange">Đổi điểm hoạt động</string>
+    <string name="ctcbuy">Mua C2C</string>
+    <string name="ctcsell">C2C bán</string>
+    <string name="noAddAddressTip">Không có địa chỉ gửi tiền, vui lòng thêm nó trên máy tính</string>
+    <string name="type">loại</string>
+    <string name="amount">số lượng</string>
+    <string name="poundage">Phí xử lý</string>
+    <string name="detailTableViewTip">Không có lịch sử giao dịch</string>
+    <string name="MatchAmount">Số lượng cặp</string>
+    <string name="MaxMatchAmount">Số lượng cặp tối đa</string>
+    <string name="mentionMoneyAddress">Địa chỉ rút tiền</string>
+    <string name="top_up">Nạp điện</string>
+    <string name="withdrawal">rút</string>
+    <string name="transfer">chuyển khoản</string>
+    <string name="coinCurrencyTrading">Giao dịch tiền tệ</string>
+    <string name="FiatMoneyBuy">Mua tiền tệ Fiat</string>
+    <string name="FiatMoneySell">Tiền tệ Fiat bán</string>
+    <string name="activitiesReward">Giải thưởng hoạt động</string>
+    <string name="promotionRewards">Phần thưởng khuyến mãi</string>
+    <string name="shareOutBonus">Cổ tức</string>
+    <string name="vote">bầu cử</string>
+    <string name="ArtificialTop_up">Nạp tiền thủ công</string>
+
+
+    <!--充币 提币-->
+    <string name="savePhoto">Lưu mã QR vào album</string>
+    <string name="copyAddress">Sao chép địa chỉ</string>
+    <string name="unChargeMoneyTip1">Không có địa chỉ gửi tiền</string>
+    <string name="inputAddAdress">Vui lòng nhập hoặc chọn địa chỉ</string>
+    <string name="accountNum">Số lượng đến</string>
+    <string name="addMoneyTip">Phí xử lý phải ở mức</string>
+    <string name="addMoneyTip2">Số tiền rút tối thiểu</string>
+
+
+    <!--我的广告-->
+    <string name="grounding">Hiện đã lên kệ</string>
+    <string name="shelved">Đã bị loại bỏ</string>
+    <string name="limit">Giới hạn</string>
+
+
+    <!--我的信息-->
+    <string name="account_settings">Cài đặt tài khoản</string>
+    <string name="photo">Ảnh đại diện</string>
+    <string name="binding_phone">Ràng buộc số điện thoại di động</string>
+    <string name="binding_email">Hộp thư ràng buộc</string>
+    <string name="binding_account">Những tài khoản có thể nhận được</string>
+    <string name="login_password">mật khẩu đăng nhập</string>
+    <string name="capital_password">Mật khẩu quỹ</string>
+    <string name="capital_passwordTip">Vui lòng nhập mật khẩu quỹ</string>
+    <string name="id_credit">Đã xác minh</string>
+    <string name="bound">Ôn lại</string>
+    <string name="bound2">Đã được chuẩn bị</string>
+    <string name="unbound">Không ràng buộc</string>
+    <string name="had_set">Ôn lại</string>
+    <string name="not_set">Không được thiết lập</string>
+    <string name="verification">xác minh</string>
+    <string name="unverified">không công nhận, không chứng nhận</string>
+    <string name="creditting">đang xem xét</string>
+    <string name="creditfail">Kiểm tra thất bại</string>
+    <string name="ali_account">Tài khoản alipay</string>
+    <string name="weichat_account">Tài khoản WeChat</string>
+    <string name="unionpay_account">Số tài khoản thẻ ngân hàng</string>
+    <string name="unionpay_accountTip">Vui lòng nhập số thẻ ngân hàng</string>
+    <string name="unionpay_accountTip2">Vui lòng nhập lại số thẻ ngân hàng</string>
+    <string name="QRcode_for_receivables">Nhận mã QR</string>
+    <string name="alipay_binding">Alipay ràng buộc</string>
+    <string name="bank_card_binding">Ràng buộc thẻ ngân hàng</string>
+    <string name="bank">tài khoản ngân hàng</string>
+    <string name="account_opening_branch">Chi nhánh mở tài khoản</string>
+    <string name="account_opening_branchTip">Vui lòng nhập chi nhánh mở tài khoản</string>
+    <string name="confirm_cardnumber">Xác nhận số thẻ</string>
+    <string name="diff_cardnumber">Số thẻ ngân hàng không nhất quán</string>
+    <string name="weChat_binding">Ràng buộc WeChat</string>
+    <string name="binding">Trói buộc</string>
+
+
+    <!--登录-->
+    <string name="login">Đăng nhập</string>
+    <string name="regist">Đăng ký</string>
+    <string name="username">tài khoản</string>
+    <string name="username_shuru">Vui lòng nhập số điện thoại / email của bạn</string>
+
+    <string name="password">mật khẩu mở khóa</string>
+    <string name="password_shuru">Xin vui lòng nhập mật khẩu</string>
+    <string name="forgot_password">quên mật khẩu?</string>
+    <string name="goto_regist">Đăng ký ngay</string>
+    <string name="goto_login">đăng nhập ngay lập tức</string>
+    <string name="no_zhanghao">Bạn chưa có tài khoản BIZZAN?</string>
+    <string name="yes_zhanghao">Đã có tài khoản BIZZAN</string>
+
+    <!--注册-->
+    <string name="email_sign_up">đăng kí thư điện tử</string>
+
+    <string name="phone_sign_up">Đăng ký số điện thoại di động</string>
+    <string name="phone_number">số điện thoại</string>
+    <string name="send_code">Gửi mã xác minh</string>
+    <string name="re_send">Yêu cầu lại</string>
+    <string name="phone_code">Mã xác minh SMS</string>
+    <string name="email_code">Mã xác minh e-mail</string>
+    <string name="repeat_password">lặp lại mật khẩu</string>
+    <string name="phone_not_correct">số điện thoại không chính xác</string>
+    <string name="phone_not_correct_email">Email không chính xác</string>
+    <string name="pwd_diff">Hai mật khẩu không nhất quán!</string>
+    <string name="code">Mã xác nhận</string>
+    <string name="code_shuru">Vui lòng nhập mã xác minh điện thoại</string>
+    <string name="code_shuru_email">Vui lòng nhập mã xác minh email</string>
+    <string name="code1_shuru">Vui lòng nhập mã mời</string>
+
+
+    <!--忘记密码-->
+    <string name="email">Thư</string>
+    <string name="email_retrieve">Email xác thực</string>
+    <string name="phone_retrieve">Quên mật khẩu</string>
+    <string name="email_diff">Định dạng e-mail không chính xác</string>
+
+
+    <!--充币-->
+    <string name="copy_success">Sao chép vào clipboard!</string>
+    <!--关于我们-->
+    <string name="about_1">
+Nền tảng giao dịch tài sản mã hóa kỹ thuật số quốc tế BIZZAN là một nền tảng giao dịch tài sản kỹ thuật số toàn diện. Chúng tôi có sức mạnh kỹ thuật hàng đầu, dịch vụ khách hàng chất lượng cao và trải nghiệm người dùng tốt, cung cấp nền tảng trao đổi trực tuyến miễn phí cho phần lớn những người đam mê tiền kỹ thuật số. \ n \ n
+Nền tảng giao dịch tài sản mã hóa kỹ thuật số quốc tế BIZZAN cũng cung cấp các dịch vụ blockchain một cửa bao gồm lập kế hoạch sách trắng về tiền tệ kỹ thuật số, điều chỉnh thuật toán mã hóa, nghiên cứu và phát triển tiền kỹ thuật số và ra mắt nền tảng giao dịch. \ n \ n Các
+trung tâm hoạt động ở nước ngoài của nền tảng giao dịch tài sản mã hóa kỹ thuật số quốc tế BIZZAN đã được thành lập tại Singapore, Campuchia và Marshall. Có ba văn phòng trong nước ở Bắc Kinh, Trịnh Châu và Thâm Quyến; trụ sở chính của Trung Quốc được thành lập tại Khu Công nghiệp Thông tin Quốc tế Hải Nam Lingshui Qingshuiwan. \n</string>
+    <string name="about_2">Sự phát triển hiện tại của tài sản kỹ thuật số đang diễn ra đầy biến động, với những điều tốt và xấu lẫn lộn. BIZZAN sẽ sàng lọc các tài sản kỹ thuật số chất lượng cao, chú ý đến tính minh bạch và cấu trúc quản trị của dự án, dựa trên các tiêu chí lựa chọn được hình thành bởi hệ thống đánh giá riêng của mình, tham khảo các quyết định của các nhà đầu tư thị trường và cùng khám phá giá trị của chất lượng cao Tài sản kỹ thuật số. \ n Triết lý của chúng tôi là: tạo ra một vùng đất sinh thái chất lượng cao để lưu thông giá trị và đồng canh tác với mọi thành viên tự do tụ tập ở đây. \n</string>
+    <string name="about_3">Mục tiêu của BIZZAN là xây dựng một nền tảng giao dịch tương đối phi tập trung. Môi trường hoạt động của nền tảng đang phát triển theo hướng an toàn, công bằng và lành mạnh, đổi mới và có thể lặp lại, đồng thời phù hợp với xu hướng phát triển và tiến bộ của xã hội.</string>
+
+    <string-array name="home_two_top_tab">
+        <item>Không bắt buộc</item>
+        <item>USDT</item>
+        <item>BTC</item>
+        <item>ETH</item>
+    </string-array>
+
+    <string-array name="home_six_top_tab">
+        <item>Mở một vị trí</item>
+        <item>Thanh toán</item>
+    </string-array>
+
+    <string-array name="home_seven_top_tab">
+        <item>Kết quả trong quá khứ</item>
+        <item>Thị trường thời gian thực</item>
+    </string-array>
+
+    <string-array name="k_line_tab">
+        <item>Chia sẻ thời gian</item>
+        <item>1 phút</item>
+        <item>5 phút</item>
+        <item>1 giờ</item>
+        <item>1 ngày</item>
+        <item>30 phút</item>
+        <item>1 tuần</item>
+        <item>Tháng một</item>
+    </string-array>
+
+    <string-array name="k_line_tab_option">
+        <item>Chia sẻ thời gian</item>
+        <item>1 phút</item>
+        <item>5 phút</item>
+        <item>30 phút</item>
+        <item>1 giờ</item>
+        <item>1 ngày</item>
+    </string-array>
+
+
+    <string-array name="order_status">
+        <item>Chưa thanh toán</item>
+        <item>Đã thanh toán</item>
+        <item>hoàn thành</item>
+        <item>Đã hủy</item>
+        <item>Hấp dẫn</item>
+    </string-array>
+
+    <string-array name="ctc_payType">
+        <item>Thẻ ngân hàng</item>
+        <item>Alipay</item>
+        <item>Thanh toán qua WeChat</item>
+    </string-array>
+
+    <string-array name="ctc_payTypeBank">
+        <item>Thẻ ngân hàng</item>
+    </string-array>
+
+    <string-array name="bank_name">
+
+        <item>ICBC</item>
+        <item>Ngân hàng Nông nghiệp Trung Quốc</item>
+        <item>Ngân hàng Xây dựng Trung Quốc</item>
+        <item>Ngân hàng Tiết kiệm Bưu điện Trung Quốc</item>
+        <item>Ngân hàng Thương gia Trung Quốc</item>
+        <item>ngân hàng Trung Quốc</item>
+        <item>Ngân hàng Giao thông</item>
+        <item>Ngân hàng CITIC</item>
+        <item>Ngân hàng Hsbc</item>
+        <item>Ngân hàng Minsheng Trung Quốc</item>
+        <item>Ngân hàng Guangfa Trung Quốc</item>
+        <item>Ping An Bank</item>
+        <item>Ngân hàng Công nghiệp</item>
+        <item>Ngân hàng Phát triển Phố Đông Thượng Hải</item>
+        <item>Ngân hàng Zheshang</item>
+        <item>Ngân hàng Bột Hải</item>
+        <item>Ngân hàng Evergrowing</item>
+        <item>Citibank</item>
+        <item>Ngân hàng Standard Chartered</item>
+        <item>Ngân hàng Hsbc</item>
+        <item>Ngân hàng China Everbright</item>
+        <item>Ngân hàng Thượng Hải</item>
+        <item>Ngân hàng Giang Tô</item>
+        <item>Ngân hàng Trùng Khánh</item>
+        <item>Ngân hàng Thiên Tân</item>
+        <item>Ngân hàng Hạ Môn</item>
+        <item>ngân hàng thương mại thành phố</item>
+        <item>Ngân hàng thương mại nông thôn</item>
+        <item>Ngân hàng Huishang</item>
+    </string-array>
+
+    <string-array name="timeLimit">
+
+        <item>15 phút</item>
+        <item>30 phút</item>
+        <item>45 phút</item>
+        <item>60 phút</item>
+
+    </string-array>
+
+
+    <string name="bid">Mua</string>
+    <string name="number">số lượng</string>
+    <string name="number2">số lượng:</string>
+    <string name="price">giá</string>
+    <string name="selling">Lệnh bán</string>
+    <string name="time">thời gian</string>
+    <string name="direction">phương hướng</string>
+
+
+    <string-array name="k_line_depth">
+        <item name="depth">chiều sâu</item>
+        <item name="font_kline_volume">làm cho một thỏa thuận</item>
+    </string-array>
+    <string-array name="exchange_type">
+        <item name="no_select">hủy lựa chọn</item>
+        <item name="top_up">Nạp điện</item>
+        <item name="withdrawal">rút</item>
+        <item name="transfer">chuyển khoản</item>
+        <item name="coinCurrencyTrading">Giao dịch tiền tệ</item>
+        <item name="FiatMoneyBuy">Mua OTC</item>
+        <item name="FiatMoneySell">Bán OTC</item>
+        <item name="activitiesReward">Giải thưởng hoạt động</item>
+        <item name="promotionRewards">Phần thưởng khuyến mãi</item>
+        <item name="shareOutBonus">Cổ tức</item>
+        <item name="vote">bầu cử</item>
+        <item name="ArtificialTop_up">Nạp tiền thủ công</item>
+        <item name="match">airdrop</item>
+        <item name="Activity_buy">Đổi điểm hoạt động</item>
+        <item name="ctc_buy">CTC mua</item>
+        <item name="ctc_sell">CTC bán</item>
+
+        <item name="red_out">Phong bì đỏ được phát hành</item>
+        <item name="red_in">Bộ sưu tập phong bì đỏ</item>
+        <item name="withdrawcode_out">Mã rút tiền</item>
+        <item name="withdrawcode_in">Nạp mã rút tiền</item>
+        <item name="contract_fee">Phí hợp đồng vĩnh viễn</item>
+        <item name="contract_proit">Lợi nhuận hợp đồng vĩnh viễn</item>
+        <item name="contract_loss">Tổn thất hợp đồng vĩnh viễn</item>
+        <item name="option_fail">Dự đoán hợp đồng thất bại</item>
+        <item name="option_fee">Phí hợp đồng dự báo</item>
+        <item name="option_reward">Dự báo tiền thưởng hợp đồng</item>
+
+    </string-array>
+    <!-- TODO: 以下是新加的 -->
+
+    <!--    登录-->
+    <string name="input_account_password">Vui lòng nhập mật khẩu tài khoản của bạn!</string>
+    <string name="login_register">đăng nhập Đăng ký</string>
+    <!--    手势验证-->
+    <string name="hint">dấu</string>
+    <string name="forget_pwd">Quên mật khẩu cử chỉ, bạn cần đăng nhập lại!</string>
+    <string name="go_login">Đi đến đăng nhập</string>
+    <string name="least_four_dot">Ít nhất 4 điểm được kết nối, vui lòng nhập lại</string>
+    <string name="pwd_ok">Mật khẩu là chính xác</string>
+    <string name="input_gesture_pwd">Vui lòng nhập mật khẩu cử chỉ</string>
+    <string name="forget_gesture_pwd">Quên mật khẩu cử chỉ?</string>
+    <string name="open_gesture">Để đảm bảo an toàn cho số tiền của bạn, bạn nên đi tới [Của tôi] -&gt; [Cài đặt bảo mật] -&gt; [Mật khẩu cử chỉ] để bật chức năng mật khẩu cử chỉ!</string>
+    <string name="no_hint">Đừng nhắc lại</string>
+    <string name="photo_album">album ảnh</string>
+
+    <!--    主页-->
+    <string name="Professional_contract">Hợp đồng chuyên nghiệp</string>
+    <string name="Option_contract">Hợp đồng quyền chọn</string>
+    <string name="input_direction">Vui lòng nhập hướng</string>
+    <string name="input_trading">Vui lòng nhập cặp giao dịch</string>
+    <string name="input_type">Vui lòng nhập loại</string>
+    <string name="start_stop_time">Thời gian bắt đầu và kết thúc</string>
+    <string name="reset">Cài lại</string>
+    <string name="questions_guides_information">Câu hỏi / Hướng dẫn / Thông tin</string>
+    <string name="news_events_information">Tin tức / Hoạt động / Thông tin</string>
+    <string name="announcement_center">sự thông báo</string>
+    <string name="money_in_out">Gửi / rút nhân dân tệ</string>
+    <string name="up_announcement">Tăng danh sách</string>
+    <string name="down_announcement">Danh sách từ chối</string>
+    <string name="FiatMoney">Tiền tệ Fiat</string>
+    <string name="input_coin">Vui lòng nhập đơn vị tiền tệ</string>
+    <string name="stop_time_create_time">Thời gian bắt đầu và kết thúc là thời điểm hoa hồng được tạo ra</string>
+    <string name="receiving_set">Cài đặt bộ sưu tập</string>
+
+    <!--    我的-->
+    <string name="my_input_name">vui lòng nhập tên thật của bạn</string>
+    <string name="my_input_id">Vui lòng nhập số ID</string>
+    <string name="my_no_uploading">Ảnh ID</string>
+    <string name="my_no_pass">Lý do không xem xét được:</string>
+    <string name="tv_coins">Tài khoản tiền tệ</string>
+    <string name="tv_constract">Tài khoản vĩnh viễn</string>
+
+    <string name="autonym1">Hãy chờ xem xét!</string>
+    <string name="autonym2">Danh tính tên thật đã được xác minh!</string>
+    <string name="autonym3">Người dùng hết hạn, vui lòng đăng nhập lại</string>
+    <string name="help_centre">Cứu giúp</string>
+    <string name="often_issue">vấn đề thường gặp</string>
+    <string name="new_guide">Hướng dẫn cho người mới bắt đầu</string>
+    <string name="deal_guide">Hướng dẫn giao dịch</string>
+    <string name="currency_data">Thông tin tiền tệ</string>
+    <string name="market_technology">Công nghệ thị trường</string>
+    <string name="clause_protocol">Thỏa thuận điều khoản</string>
+    <string name="tv_else">khác</string>
+    <string name="bank_card_name">Tên thẻ ngân hàng</string>
+    <string name="bank_card_phone">Số thẻ ngân hàng</string>
+
+    <string name="my_invite">Lời mời của tôi</string>
+    <string name="my_invite_link">Liên kết lời mời của tôi</string>
+    <string name="one_friend">Bạn cấp một</string>
+    <string name="two_friend">Bạn cấp hai</string>
+    <string name="commission_revenue">Thu nhập hoa hồng</string>
+    <string name="partnership_level">Cấp độ quan hệ đối tác</string>
+    <string name="legal_coin_money">Tiền gửi tiền Fiat</string>
+    <string name="one_message">Thông tin cá nhân</string>
+
+    <string name="copylink">sao chép đường dẫn</string>
+    <string name="saveImage">lưu hình ảnh</string>
+    <string name="savelocally">Đã lưu cục bộ</string>
+
+
+    <!-- C2C -->
+    <string name="tv_wait_order">Danh sách hàng chờ</string>
+    <string name="tv_already_order">Đơn hang đa nhận</string>
+    <string name="tv_now_payment">Thanh toán ngay lập tức</string>
+    <string name="tv_payment">Đã thanh toán</string>
+    <string name="tv_succee">hoàn thành</string>
+    <string name="tv_cancel">Đã hủy</string>
+    <string name="text_good">Khen</string>
+    <string name="buy_usdt">Mua USDT</string>
+    <string name="sell_usdt">Bán USDT</string>
+    <string name="buy_price">Giá mua:</string>
+    <string name="buy_number">Số lượng mua:</string>
+    <string name="buy_type">phương thức thanh toán:</string>
+    <string name="buy_money">Số tiền thanh toán:</string>
+    <string name="already_buy">Sau khi đặt hàng, vui lòng hoàn tất thanh toán trong vòng 30 phút và đánh dấu đơn hàng là "đã thanh toán"</string>
+    <string name="sell_price">Gia ban:</string>
+    <string name="sell_number">Số lượng bán:</string>
+    <string name="sell_type">phương thức thanh toán:</string>
+    <string name="deal_notice">Thông báo giao dịch</string>
+
+    <!--    订单-->
+    <string name="order_time">thời gian phục vụ</string>
+    <string name="settlement_amount">Tổng quyết toán</string>
+    <string name="Payment_receipt_account">Tài khoản thanh toán / nhận tiền</string>
+    <string name="gather_code">Nhận mã</string>
+    <string name="account_paid_tab">Đánh dấu đã thanh toán</string>
+    <string name="remove_order">Hủy đơn hàng</string>
+
+    <!--合约-->
+    <string name="contract">hợp đồng</string>
+    <string name="text_open_many">Mở lâu</string>
+    <string name="text_open_null">Không gian mở</string>
+    <string name="text_flatmore">Pindo</string>
+    <string name="text_flatnull">Không khí phẳng</string>
+    <string name="text_all_model">Chế độ toàn bộ kho</string>
+    <string name="text_chase_model">Chế độ kho theo kho</string>
+    <string name="text_limit_entrust">Giới hạn đơn hàng</string>
+    <string name="text_Market_entrust">Đặt hàng ở siêu thị</string>
+    <string name="text_plan_entrust">Lập kế hoạch hoa hồng</string>
+    <string name="text_hold">Vị trí hiện tại</string>
+    <string name="text_current_entrust">Hoa hồng hiện tại</string>
+    <string name="text_history_entrust">Hoa hồng lịch sử</string>
+    <string name="text_entrust_details">Chi tiết hoa hồng</string>
+    <string name="text_clear">Hủy đơn hàng</string>
+    <string name="text_entrust_type">Loại hoa hồng</string>
+    <string name="text_enter_price_constract">Giá hoa hồng</string>
+    <string name="text_trigger_price_constract">Giá kích hoạt</string>
+    <string name="text_transaction_price">giá niêm yết</string>
+    <string name="text_guarantee_money">Lề</string>
+    <string name="text_entrust_number">Số lượng đơn đặt hàng</string>
+    <string name="text_leverage">Tận dụng</string>
+    <string name="text_earnings">thu nhập = earnings</string>
+    <string name="text_earnings_rate">tỷ lệ lợi nhuận</string>
+    <string name="text_inventory">Quan tâm mở</string>
+    <string name="text_Amount">Có thể ăn trước</string>
+    <string name="text_average_open">Giá mở cửa trung bình</string>
+    <string name="text_Current_margin">Ký quỹ hiện tại</string>
+    <string name="text_margin_rate">Tỷ lệ ký quỹ</string>
+    <string name="text_compute">Thanh toán lãi và lỗ</string>
+    <string name="ent_status1">Chạy thử</string>
+    <string name="ent_status2">Đã thu hồi</string>
+    <string name="ent_status3">Ủy quyền không thành công</string>
+    <string name="ent_status4">Đã ủy thác thành công</string>
+    <string name="ent_statusblast">Thanh toán</string>
+    <string name="text_open_flat">Mở / đóng một vị trí</string>
+    <string name="text_open">Mở một vị trí</string>
+    <string name="text_flat">Thanh toán</string>
+    <string name="buyOpenmore">Mua mở dài</string>
+    <string name="sellOpennull">Bán khống</string>
+    <string name="buyflatnull">Mua khống</string>
+    <string name="sellflatmore">Bán nhiều hơn</string>
+    <string name="Openmore">Có thể mở thêm:</string>
+    <string name="Opennull">Có thể mở:</string>
+    <string name="flatnull">Các vị thế bán có thể được đóng:</string>
+    <string name="flatmore">Các vị trí dài có thể được đóng:</string>
+    <string name="zhang">Tờ giấy</string>
+    <string name="text_limit">Giới hạn đơn hàng</string>
+    <string name="text_Market">Đặt hàng ở siêu thị</string>
+    <string name="tv_select_condition">Vui lòng chọn tiêu chí bộ lọc</string>
+    <string name="tv_select_start_time">Vui lòng chọn thời gian bắt đầu</string>
+    <string name="tv_select_finish_time">Vui lòng chọn thời gian kết thúc</string>
+
+    <string name="input_big_buy">Số lượng đầu vào lớn hơn số lượng có sẵn để mua!</string>
+    <string name="find_error">Đã xảy ra lỗi bất thường!</string>
+    <string name="put_list_ok">Đơn hàng đang chờ xử lý thành công</string>
+    <string name="more_head">Dài</string>
+    <string name="null_head">Ngắn ngủi</string>
+    <string name="remove_entrust">Thu hồi thành công hoa hồng</string>
+    <string name="default_market">Giá hoa hồng mặc định là giá thị trường</string>
+    <string name="input_price_number">Vui lòng nhập giá và số lượng</string>
+    <string name="input_ok_buy_number">Vui lòng nhập số lượng mua chính xác</string>
+    <string name="input_ok_buy_price">Vui lòng nhập đúng giá mua</string>
+    <string name="input_ok_buy_sum">Vui lòng nhập tổng số tiền mua chính xác</string>
+    <string name="input_ok_sell_number">Vui lòng nhập đúng số lượng đã bán</string>
+    <string name="input_ok_sell_price">Vui lòng nhập giá bán chính xác</string>
+
+
+    <string name="input_entrust_price_number">Vui lòng nhập giá hoa hồng và số lượng</string>
+    <string name="number_big_zero">Số lượng đặt hàng phải lớn hơn 0</string>
+    <string name="input_ok_entrust_price">Vui lòng nhập giá hoa hồng chính xác</string>
+    <string name="input_number">Vui lòng nhập số lượng</string>
+    <string name="entrust_num_btc">Ký gửi (BTC)</string>
+    <string name="entrust_ok_btc">Khối lượng (BTC)</string>
+    <string name="price_btc">Giá (BTC)</string>
+    <string name="number_btc">Số lượng (BTC)</string>
+    <string name="entrust_money">Hoa hồng</string>
+    <string name="entrust_price">Giá hoa hồng:</string>
+    <string name="usdt_account">Tài khoản USDT</string>
+    <string name="usable">Có sẵn:</string>
+    <string name="vendibility">Có sẵn để bán:</string>
+    <string name="one_zhang">1 tờ = </string>
+    <string name="select_multiple">Chọn nhiều</string>
+
+
+    <!--钱包管理-->
+    <string name="tv_bi">Chọn đơn vị tiền tệ</string>
+    <string name="notChargeMoneyTip">Nền tảng không hỗ trợ tiền gửi</string>
+    <string name="notMentionMoneyTip">Nền tảng không hỗ trợ rút tiền</string>
+
+    <string name="red_out">Phong bì đỏ được phát hành</string>
+    <string name="red_in">Bộ sưu tập phong bì đỏ</string>
+    <string name="withdrawcode_out">Mã rút tiền</string>
+    <string name="withdrawcode_in">Nạp mã rút tiền</string>
+    <string name="contract_fee">Phí hợp đồng vĩnh viễn</string>
+    <string name="contract_proit">Lợi nhuận hợp đồng vĩnh viễn</string>
+    <string name="contract_loss">Tổn thất hợp đồng vĩnh viễn</string>
+    <string name="option_fail">Dự đoán hợp đồng thất bại</string>
+    <string name="option_fee">Phí hợp đồng dự báo</string>
+    <string name="option_reward">Dự báo tiền thưởng hợp đồng</string>
+
+    <!--充币 提币-->
+    <string name="charge_record">Hồ sơ đặt cọc</string>
+    <string name="no_remark">Không có lưu ý gì</string>
+    <string name="now_link">Đang kết nối</string>
+    <string name="node">nút</string>
+    <string name="rush1">Số tiền nạp tối thiểu</string>
+    <string name="rush2">Các khoản nạp ít hơn số tiền tối thiểu sẽ không được ghi có vào tài khoản.</string>
+    <string name="rush3">Vui lòng không nạp bất kỳ tài sản không phải tiền tệ nào vào địa chỉ trên, nếu không tài sản sẽ không được truy xuất.</string>
+    <string name="rush4">Sau khi bạn nạp tiền vào địa chỉ trên, bạn cần xác nhận toàn bộ nút mạng blockchain. Nói chung, mạng chính của blockchain sẽ được ghi có sau 3 lần xác nhận mạng.</string>
+    <string name="rush5">Địa chỉ nạp tiền của bạn sẽ không thay đổi thường xuyên, bạn có thể nạp tiền, nếu có thay đổi, chúng tôi sẽ cố gắng thông báo cho bạn qua email hoặc thông báo trên website.</string>
+    <string name="rush6">Đảm bảo xác nhận rằng môi trường hoạt động là an toàn để ngăn thông tin bị giả mạo hoặc bị rò rỉ.</string>
+    <string name="no_rush">Không có địa chỉ nạp tiền, vui lòng không nạp tiền!</string>
+    <string name="save_ok">đã lưu thành công</string>
+    <string name="create_rush">Chuỗi khối đang tạo địa chỉ. Vui lòng thoát khỏi giao diện Tài sản của tôi và nhập lại sau.</string>
+    <string name="rush_address">Địa chỉ gửi tiền</string>
+    <string name="rush_number">Số lượng nạp</string>
+    <string name="Waiting_money">Đang chờ phát hành tiền xu</string>
+    <string name="fail">Thất bại</string>
+    <string name="mention_money_record">Hồ sơ rút tiền</string>
+    <string name="charge_money_attention">Vui lòng nhập nhận xét (Bản ghi nhớ) khi sạc lại</string>
+    <string name="charge_money_notification">• Không nạp bất kỳ tài sản không phải tiền tệ nào vào địa chỉ trên, nếu không sẽ không lấy lại được tài sản. \ n • Sau khi bạn nạp tiền vào địa chỉ trên, bạn cần xác nhận toàn bộ nút mạng blockchain. Nói chung, mạng chính của blockchain sẽ được ghi có sau 3 lần xác nhận mạng. \ n • Địa chỉ nạp tiền của bạn sẽ không thay đổi thường xuyên, bạn có thể nạp tiền; nếu có bất kỳ thay đổi nào, chúng tôi sẽ cố gắng thông báo cho bạn thông qua email hoặc thông báo trên trang web. \ n • Hãy đảm bảo rằng môi trường hoạt động an toàn để ngăn thông tin bị giả mạo hoặc bị rò rỉ.</string>
+    <string name="mention_money_time">Thời gian rút tiền</string>
+    <string name="mention_money_number">Số lượng rút tiền</string>
+
+
+    <!--我的信息-->
+    <string name="input_Alipay">Vui lòng nhập số Alipay của bạn</string>
+    <string name="input_fund_pwd">Vui lòng nhập mật khẩu quỹ chính xác</string>
+    <string name="input_code">vui lòng nhập mã xác nhận</string>
+    <string name="input_wechat_account">Vui lòng nhập tài khoản WeChat</string>
+    <string name="input_qq_account">Vui lòng nhập tài khoản QQ của bạn</string>
+    <!--登录-->
+    <string name="username_shuru_regist">Vui lòng nhập số điện thoại</string>
+    <string name="setting_gather_type">Vui lòng thiết lập phương thức thanh toán của bạn, hãy đảm bảo sử dụng tài khoản tên thật của bạn</string>
+    <!--注册-->
+    <string name="email_shuru">vui lòng nhập email của bạn</string>
+    <!--    法币-->
+    <string name="status_1">Đang đợi người chấp nhận đơn đặt hàng ...</string>
+    <string name="status_2">Người nhận đã nhận đơn hàng, vui lòng thanh toán càng sớm càng tốt</string>
+    <string name="status_3">Đang đợi người chấp nhận phát hành đơn vị tiền tệ ...</string>
+    <string name="status_4">Xin chúc mừng! Đơn hàng đã được hoàn thành!</string>
+    <string name="status_5">Người chấp nhận đã nhận được đơn đặt hàng và đang thanh toán ...</string>
+    <string name="status_6">Người chấp nhận đã thanh toán, hãy xác nhận rằng đơn vị tiền tệ đang được phát hành ...</string>
+    <string name="transfer_to_account">Vui lòng chuyển vào tài khoản người chấp nhận sau</string>
+    <string name="receive">Các tài khoản sau của bạn sẽ nhận được tiền từ người chấp nhận</string>
+    <string name="timed_out">Đơn đặt hàng đã hết thời gian</string>
+    <string name="time_remaining">thời gian còn lại</string>
+    <string name="fen">Phút</string>
+    <string name="miao">thứ hai</string>
+    <string name="up_appeal">Vui lòng đợi nửa giờ sau khi thanh toán để nộp đơn kháng cáo</string>
+    <string name="replicated">Đã sao chép</string>
+    <string name="merchants_certification">Chứng nhận người bán</string>
+    <string name="apply_merchant">Đăng ký để trở thành một doanh nghiệp</string>
+    <string name="publish_advertising">Đặt một quảng cáo</string>
+    <string name="recheck">Xem xét lại</string>
+    <string name="legal_agreement1">tôi đã đọc và đồng ý</string>
+    <string name="legal_agreement2">"Thỏa thuận người bán được chứng nhận"</string>
+    <string name="legal_agreement3">sự thỏa thuận của người dùng</string>
+    <string name="apply_immediately">nộp đơn ngay lập tức</string>
+    <string name="phone">điện thoại di động</string>
+    <string name="input_phone">Vui lòng nhập số điện thoại</string>
+    <string name="Currency_deposit">Tiền ký quỹ</string>
+    <string name="deposit_number">Số tiền ký quỹ</string>
+    <string name="my_asset_attest">Chứng nhận tài sản kỹ thuật số cá nhân</string>
+    <string name="number_asset_attest">Chứng chỉ giao dịch tài sản kỹ thuật số</string>
+    <string name="no_upload">Không được tải lên</string>
+    <string name = "apply_for_loan"> Đăng ký đầu hàng </string>
+    <string name = "quit_merchant"> Áp dụng cho Người bán từ bỏ </string>
+
+    <string name = "to_logout"> Bạn hiện đang thực hiện thao tác đăng xuất doanh nghiệp. Sau khi xác nhận việc gửi đơn đăng ký, bạn không thể hủy thao tác này. Bạn có chắc chắn muốn làm điều này? </string>
+    <string name = "reason"> Vui lòng điền vào lý do hủy </string>
+    <string name="reapply">Đăng ký lại</string>
+    <string name="progress3">Được kiểm duyệt</string>
+    <string name="progress4">xác minh</string>
+    <string name="progress5">Kiểm tra thất bại</string>
+    <string name="progress8">Tạm dừng đang chờ xem xét</string>
+    <string name="progress9">Xem xét hủy không thành công</string>
+    <string name="progress10">Đã thông qua xem xét hủy</string>
+
+
+    <!--    web-->
+    <string name="help">Cứu giúp</string>
+    <string name="details">Thông tin chi tiết</string>
+    <string name="web_url">bizzan.com</string>
+    <string name="web_tv1">Nền tảng giao dịch Bitcoin toàn cầu</string>
+    <string name="web_tv2">Nền tảng giao dịch tài sản kỹ thuật số toàn cầu</string>
+    <string name="web_share">chia sẻ</string>
+
+
+    <!--我的广告-->
+    <string name="up_shelf">Đặt trên giá</string>
+    <string name="down_shelf">Không có giá</string>
+    <string name="Alipay">Alipay</string>
+    <string name="wechat">WeChat</string>
+    <string name="unionpay">UnionPay</string>
+    <string name="cause">lý do</string>
+    <string name="up_picture">Vui lòng xác nhận rằng tất cả thông tin đã được điền và tất cả các hình ảnh đã được tải lên</string>
+    <string name="read_agreement">Vui lòng đọc thỏa thuận trước và chọn đọc</string>
+    <string name="message_list">Danh sách tin nhắn</string>
+
+    <!--app升级提示-->
+    <string name="up_app">\ nRất! APP đã được nâng cấp! \ n Bạn nên nâng cấp lên phiên bản mới nhất càng sớm càng tốt. Việc không nâng cấp có thể ảnh hưởng đến trải nghiệm và bảo mật tài chính của bạn!</string>
+
+    <!--关于我们-->
+    <string name="about_title1">\ nGiới thiệu về BIZZAN \ n</string>
+    <string name="about_title2">\ n Khái niệmBIZZAN \ n</string>
+    <string name="about_title3">\ n Mục tiêuBIZZAN \ n</string>
+    <string name="about_title4">\ nLiên hệ với chúng tôi \ n</string>
+    <string name="about_email">Email: service@bizzan.com</string>
+    <string name="about_gang">Cộng đồng chính thức của BIZZAN</string>
+
+    <!--    身份认证-->
+    <string name="up_you_picture">Chụp và tải lên ảnh ID của bạn</string>
+    <string name="look_sample_graph">Bấm để xem hình ảnh mẫu</string>
+
+    <!--    k线-->
+    <string name="high">cao</string>
+    <string name="low">Thấp</string>
+
+    <string name="username_login">tài khoản</string>
+    <string name="username_shuru_login">Vui lòng nhập số điện thoại / email của bạn</string>
+
+
+    <string-array name="k_line_data">
+        <item>thời gian</item>
+        <item>mở</item>
+        <item>cao</item>
+        <item>Thấp</item>
+        <item>nhận được</item>
+        <item>Thăng trầm</item>
+        <item>Báo giá thay đổi</item>
+        <item>Âm lượng</item>
+    </string-array>
+
+    <!--   期权 -->
+    <string name="option">Lựa chọn</string>
+    <string name="text_use_balance">Số dư khả dụng</string>
+    <string name="text_current_delivery">Giao hàng hiện tại</string>
+    <string name="text_history_delivery">Lịch sử định cư</string>
+    <string name="text_buy_up_total">Tổng giá mua</string>
+    <string name="text_buy_down_total">Tổng lượng mua xuống</string>
+    <string name="text_my_storehouse">Vị trí mở của tôi</string>
+    <string name="text_look_up">Tăng giá</string>
+    <string name="text_look_down">Bearish</string>
+    <string name="text_open_price">Giá mở cửa</string>
+    <string name="text_now_price">Giá hiện tại</string>
+    <string name="text_open_money">Số tiền mở</string>
+    <string name="text_forecast_direction">Dự báo hướng</string>
+    <string name="text_forecast_result">kết quả dự báo</string>
+    <string name="text_bonuses">Số tiền thưởng</string>
+    <string name="text_open_fee">Phí mở cửa</string>
+    <string name="text_reward_fee">Bơm</string>
+    <string name="please_select_number">Vui lòng chọn số lượng cược</string>
+    <string name="use_money_dissatisfy">Không đủ số dư khả dụng!</string>
+    <string name="nos">Ngày thứ nhất</string>
+    <string name="expect">Trông chờ</string>
+    <string name="forecast_cycle">Thời gian dự báo của giai đoạn này:</string>
+    <string name="underway">trong tiến trình</string>
+    <string name="tv_open_time">Thời gian mở cửa:</string>
+    <string name="tv_open_price">Giá mở cửa:</string>
+    <string name="tv_buy_up_total">Tổng giá mua:</string>
+    <string name="tv_receive_time">Thời gian đóng cửa:</string>
+    <string name="tv_receive_price">Giá đóng cửa:</string>
+    <string name="tv_buy_down_total">Tổng số lần mua và số lỗ:</string>
+
+
+    <string name="submit_ok">gửi thành công</string>
+    <string name="Account_rights">Vốn chủ sở hữu tài khoản</string>
+    <string name="may_money">Ký quỹ khả dụng</string>
+    <string name="use_money">Tiền ký quỹ đã sử dụng</string>
+    <string name="freeze_money">Ký quỹ cố định</string>
+    <string name="Wallet_Overturn">Chuyển nhượng tài sản</string>
+    <string name="tv_record">ghi lại</string>
+    <string name="tv_from">từ</string>
+    <string name="tv_to">đến nơi</string>
+    <string name="tv_constract_account">Tài khoản hợp đồng vĩnh viễn</string>
+    <string name="tv_balance">Thăng bằng</string>
+    <string name="tv_currency">Tiền tệ</string>
+    <string name="tv_overturn_number">Số lần chuyển tiền</string>
+    <string name="tv_input_overturn_number">Vui lòng nhập số tiền chuyển</string>
+    <string name="tv_overturn">Chuyển giao</string>
+    <string name="tv_select_account">Chọn tài khoản</string>
+    <string name="tv_select_coin">Chọn đơn vị tiền tệ</string>
+    <string name="tv_no_more">Không còn nữa</string>
+    <string name="tv_switch_more">Vui lòng chuyển mạng và thử lại hoặc hệ thống đang được nâng cấp và bảo trì (để biết chi tiết về tiến trình nâng cấp, vui lòng tham khảo trang web chính thức của PC).</string>
+    <string name="tv_no_network">Mạng di động chưa được kết nối, vui lòng kiểm tra mạng di động hoặc chuyển mạng.</string>
+    <string name="tv_examine_network">Vui lòng kiểm tra mạng di động</string>
+    <string name="tv_quit">từ bỏ</string>
+    <string name="tv_visit1">Cho phép LIFE truy cập các quyền của sổ địa chỉ, bạn có thể có được trải nghiệm tốt hơn.</string>
+    <string name="tv_visit2">Cho phép LIFE quyền mở camera, bạn có thể có được trải nghiệm tốt hơn.</string>
+    <string name="tv_fill_number">Vui lòng điền số lượng</string>
+    <string name="tv_uploading">đã tải lên</string>
+    <string name="tv_affirm_uploading_picture">Vui lòng xác nhận xem tất cả hình ảnh đã được tải lên hay chưa</string>
+    <string name="text_clear_fu_kuan">Vui lòng chọn phương thức thanh toán</string>
+    <string name="no_select">hủy lựa chọn</string>
+    <string name="tv_affirm">xác nhận</string>
+    <string name="tv_send_ok">Gửi thành công</string>
+    <string name="tv_send_fail">Gửi thất bại</string>
+    <string name="tv_need_address">Đơn vị tiền tệ này cần nhập địa chỉ chuyển khoản Ghi nhớ, vui lòng xác nhận!</string>
+    <string name="tv_message_deficiency">Thông tin không đầy đủ!</string>
+    <string name="Parse_error">Lỗi phân tích cú pháp</string>
+    <string name="no_choice">Đừng chọn</string>
+    <string name="constract">Bền vững</string>
+    <string name="input_remark">Vui lòng nhập thông báo rút tiền / Bản ghi nhớ</string>
+    <string name="security_settings">Cài đặt hệ thống bảo vệ</string>
+    <string name="my_safety">Để đảm bảo an toàn cho tài khoản của bạn, vui lòng hoàn thành xác thực tên thật trước khi thực hiện giao dịch!</string>
+    <string name="open_access">Hướng dẫn mở quyền</string>
+    <string name="open_address_access">Làm cách nào để bật quyền truy cập sổ địa chỉ điện thoại di động trong danh bạ?</string>
+    <string name="shouldfee">Phí xử lý phải trả</string>
+    <string name="discountfee">Khấu trừ phí xử lý</string>
+    <string name="realfee">Phí thanh toán thực tế</string>
+    <string name="select_currency">Vui lòng chọn đơn vị tiền tệ</string>
+    <string name="discharged">Phóng thích</string>
+    <string name="affirm_submit">xác nhận gửi</string>
+    <string name="no_free">Không tùy chọn</string>
+    <string name="now_loading">Đang tải...</string>
+    <string name="loading_bottom">Tôi có một điểm mấu chốt</string>
+    <string name="qr_code">mã QR</string>
+    <string name="save_qr_code">Nhấn và giữ để lưu trực tiếp mã QR vào album</string>
+    <string name="now_loading_center">Đang tải</string>
+    <string name="Permission_not_open">Quyền chưa được bật</string>
+    <string name="Permission_ok">Cho phép LIFE truy cập các quyền của sổ địa chỉ, bạn có thể có được trải nghiệm tốt hơn.</string>
+    <string name="look_setting">Xem cách thiết lập nó</string>
+    <string name="share_posters">Chia sẻ áp phích</string>
+    <string name="posters">Vui lòng chọn một người đăng</string>
+    <string name="tv_one">Gọi món</string>
+
+</resources>

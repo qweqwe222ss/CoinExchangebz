@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="30dp">
+
+
+    <ImageView
+        android:id="@+id/sellView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:background="#20DF3536" />
+
+
+    <TextView
+        android:id="@+id/tvSellPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="left|center_vertical"
+        android:paddingLeft="2dp"
+        android:text="@string/price"
+        android:textColor="@color/typeRed"
+        android:textSize="@dimen/sp_12" />
+
+
+
+    <TextView
+        android:id="@+id/tvSell"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:layout_marginEnd="2dp"
+        android:text="@string/selling"
+        android:textColor="@color/primaryTextGray"
+        android:layout_alignParentEnd="true"
+        android:textSize="@dimen/sp_12" />
+
+
+    <TextView
+        android:id="@+id/tvSellNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginRight="10dp"
+        android:gravity="center"
+        android:text="@string/number"
+        android:textColor="@color/primaryTextGray"
+        android:textSize="@dimen/sp_12"
+        android:layout_toStartOf="@id/tvSell" />
+</RelativeLayout>

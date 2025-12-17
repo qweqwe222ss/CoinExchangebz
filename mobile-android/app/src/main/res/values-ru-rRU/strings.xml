@@ -1,0 +1,1099 @@
+<resources>
+<!--俄语-->
+
+
+    <string name="app_name">BIZZAN</string>
+    <string name="cancle">Отмена</string>
+    <string name="confirm">Конечно</string>
+    <string name="back">возвращение</string>
+    <string name="unknown_error">неизвестная ошибка</string>
+    <string name="no_network">Нет сети в настоящее время</string>
+    <string name="parse_error">Исключение синтаксического анализа</string>
+    <string name="login_invalid">Логин недействителен, пожалуйста, авторизуйтесь снова!</string>
+    <string name="no_data">Нет данных</string>
+    <string name="submit">Отправить</string>
+    <string name="exit_again">Нажмите еще раз, чтобы выйти</string>
+    <string name="name">Имя</string>
+    <string name="new_pwd">новый пароль</string>
+    <string name="new_pwd_shuru_signup">Пожалуйста, введите пароль (комбинация цифр и букв более 6 цифр)</string>
+    <string name="new_pwd2_shuru">Пожалуйста, введите пароль еще раз</string>
+    <string name="photograph">Фотография</string>
+    <string name="success">успех</string>
+    <string name="save">спасти</string>
+
+
+    <string name="Start_downloading">Начать скачивание ... подождите</string>
+    <string name="more">Более</string>
+    <string name="index">показатель</string>
+    <string name="hide">Спрятать</string>
+    <string name="main">Главное фото</string>
+    <string name="child">Боковое изображение</string>
+    <string name="delete">Удалить</string>
+
+    <!--权限-->
+    <string name="camera_permission">Разрешение недоступно, включите разрешение камеры</string>
+    <string name="storage_permission">Разрешение недоступно, пожалуйста, включите разрешение на хранение</string>
+    <string name="password_realname">Пожалуйста, сначала настройте пароль фонда и аутентификацию настоящим именем</string>
+    <string name="binding_phone_first">Пожалуйста, сначала привяжите свой номер телефона</string>
+    <string name="realname">Пожалуйста, перейдите к аутентификации с использованием настоящего имени</string>
+    <string name="shangjia">Пожалуйста, перейдите к продавцу, чтобы подтвердить</string>
+    <string name="tishi">Пожалуйста, заполните информацию или выберите изображение повторно</string>
+
+    <!--异常-->
+    <string name="library_file_exception">Файл галереи возвращается ненормально</string>
+    <string name="Incomplete_information">Неполная информация</string>
+    <string name="xieyi">Не отмечен, чтобы принять пользовательское соглашение</string>
+    <string name="empty_address">Данные неверны, адрес пустой</string>
+    <string name="order_details_failed">Не удалось получить сведения о заказе, выполняется повторное получение</string>
+    <string name="No_qrcode">Адрес QR-кода не установлен</string>
+    <string name="No_ads">Не удалось получить рекламную информацию, повторное получение!</string>
+    <!--<string name="pwd_no_standard_tip">至少一个字母和数字6-20位</string>-->
+
+
+    <!--绑定手机号-->
+    <string name="nationality">гражданство</string>
+    <string name="china">Китай</string>
+    <string name="start_bind">Начать привязку</string>
+
+    <!--地区选择-->
+    <string name="egional_selection">Выбор региона</string>
+
+    <!--修改手机号-->
+    <string name="change_phone_num">Изменить номер мобильного телефона</string>
+    <string name="changeBindPhoneNum">Изменить привязанный номер мобильного телефона</string>
+    <string name="changeBindPhoneNumTip">Вы изменяете номер мобильного телефона, привязанный к вашей учетной записи, пожалуйста, выполните проверку личности</string>
+    <string name="receivePhoneCode">Исходный телефон может принимать проверочный код</string>
+    <string name="unReceivePhoneCode">Исходный телефон не может принять проверочный код</string>
+    <string name="unReceivePhoneCodeTip">Исходный номер мобильного телефона не может получить код подтверждения, обратитесь в службу поддержки клиентов, чтобы изменить привязку.</string>
+    <string name="handsetTailNumber">Телефонный номер</string>
+    <string name="receiveMessageCode">Получен проверочный код по SMS</string>
+
+
+    <!--修改登录密码-->
+    <string name="changeLoginPassword">Сменить пароль для входа</string>
+    <string name="changeLoginPasswordTip1">Вы привязали свой номер мобильного телефона</string>
+    <string name="changeLoginPasswordTip2">Пожалуйста, войдите снова, если модификация прошла успешно</string>
+    <string name="oldLoginPassword">Старый пароль для входа</string>
+    <string name="newLoginPassword">Новый пароль для входа</string>
+    <string name="certainPassword">Подтвердите пароль</string>
+
+    <!--设置 修改资金密码-->
+    <string name="setMoneyPassword">Установить пароль фонда</string>
+    <string name="setMoneyPasswordTip">Вы меняете пароль фонда</string>
+    <string name="changeMoneyPassword">Изменить пароль фонда</string>
+    <string name="oldMoneyPassword">Старый пароль фонда</string>
+    <string name="newMoneyPassword">Новый пароль фонда</string>
+    <string name="certainMoneyPassword">Подтвердите пароль фонда</string>
+
+    <!--身份认证-->
+    <string name="IdCardNumber">идентификационный номер</string>
+    <string name="Upload_success">Загружено успешно</string>
+
+
+    <!--主页-->
+    <string name="home">титульная страница</string>
+    <string name="market">Котировки</string>
+    <string name="transaction">торговля</string>
+
+    <string name="fabi2">Фиатные валютные операции</string>
+    <string name="account">мой</string>
+    <string name="four_danjia">цена за единицу товара</string>
+
+    <string name="dz_time">Время прибытия</string>
+    <string name="star_time">Время начала</string>
+    <string name="end_time">Время окончания</string>
+    <string name="jiaoyi_dui">Торговая пара</string>
+    <string name="jiaoyi_fangxiang">направление</string>
+    <string name="jiaoyi_weituoliang">Доверенная сумма</string>
+    <string name="jiaoyi_yichengjiao">Дело сделано</string>
+    <string name="jiaoyi_shouxufei">Плата за обработку</string>
+    <string name="login_view">Можно просмотреть после входа в систему</string>
+    <string name="login_assets">Общие активы (эквивалент USDT)</string>
+
+    <!--行情-->
+    <string name="input_search">Пожалуйста, введите ключевые слова для поиска</string>
+
+    <!--我的-->
+    <string name="not_logged_in">Не вошел</string>
+    <string name="welcome_to">Добро пожаловать на bizzan.com</string>
+    <string name="my_order">Мой заказ</string>
+    <string name="my_ads">Моя реклама</string>
+    <string name="my_message">Новости платформы</string>
+    <string name="my_entrust">Моя комиссия</string>
+    <string name="history_trust">Историческая комиссия</string>
+    <string name="my_credit">Аутентификация</string>
+
+    <string name="my_version">обновление новой версии</string>
+    <string name="has_new_version">Найдена новая версия</string>
+    <string name="my_language">Переключатель языка</string>
+    <string name="my_setting">Установите центр</string>
+    <string name="balance">Общие активы (в долларах США)</string>
+    <string name="balance_1">управление активами</string>
+    <string name="balance_2">Мои активы</string>
+    <string name="balance_3">Оборот активов в ходе хозяйственной деятельности</string>
+    <string name="my_fabi">Юридический валютный менеджмент</string>
+    <string name="logout_confirm">Вы действительно хотите выйти?</string>
+    <string name="logout_current_account">Выйти из текущей учетной записи</string>
+
+    <!-- C2C交易(承兑商版) -->
+    <string name="ctc_title">Фиатные валютные операции</string>
+    <string name="ctc_buy_amount_tips">Пожалуйста, введите количество для покупки</string>
+    <string name="ctc_amount_tips">Пожалуйста, введите число от 50 до 50000</string>
+    <string name="ctc_sell_amount_tips">Пожалуйста, введите проданное количество</string>
+
+    <!-- 平台消息-->
+    <string name="message_details">объявление</string>
+
+
+    <!-- 我的推广-->
+    <string name="remark">Памятка (Memo)</string>
+
+
+    <!-- 订单申诉-->
+    <string name="order_appeal">Заказать обращение</string>
+    <string name="appealTip">Мы обработаем ваш запрос на апелляцию в кратчайшие сроки, проявите терпение</string>
+    <string name="appealTip2">Кратко опишите причину обращения (не более 300 слов)</string>
+
+    <!-- 聊天-->
+    <string name="chat">Болтать</string>
+    <string name="send_chat">Отправить</string>
+    <string name="recently">просто</string>
+
+    <!-- 委托-->
+    <string name="item_buy">Купить</string>
+    <string name="item_sell">Продавать</string>
+    <string name="lishi">история</string>
+    <string name="current_trust">Текущая комиссия</string>
+
+    <string name="undone">Аннулировано</string>
+    <string name="traded_trade">Дело сделано</string>
+    <string name="trading">в сделке</string>
+    <string name="trust_detail">Детали транзакции</string>
+    <string name="item_time">время</string>
+    <string name="item_cost">окончательная цена</string>
+    <string name="item_number">Доверенная сумма</string>
+    <string name="item_charge">Плата за обработку</string>
+    <string name="all">все</string>
+    <string name="text_buy">Купить в</string>
+    <string name="text_buy_one">Купить</string>
+    <string name="text_sale">Продавать</string>
+    <string name="text_price">цена</string>
+    <string name="text_number">количество</string>
+    <string name="text_number2">количество:</string>
+    <string name="text_entrust">Доверенная сумма</string>
+    <string name="text_xian_login">Пожалуйста, войдите сначала</string>
+    <string name="text_login_disabled">Информация для входа недействительна, пожалуйста, войдите снова!</string>
+    <string name="text_pan">Гандикап</string>
+    <string name="login_entity">Пожалуйста, войдите / зарегистрируйтесь сначала</string>
+    <string name="text_entity">Нет данных</string>
+    <string name="text_enter_price">Пожалуйста, введите цену</string>
+
+    <string name="text_best_price">Купить по лучшей цене</string>
+    <string name="text_best_sale">Продавать по лучшей цене</string>
+    <string name="text_best_prices">Лучшая цена</string>
+    <string name="text_used">Доступный</string>
+    <string name="text_sell_one">продавать</string>
+    <string name="text_sell_two">Продавать</string>
+    <string name="text_volume">Объем</string>
+    <string name="text_average_price">Средняя цена сделки</string>
+    <string name="text_entrust_num">Доверенная сумма</string>
+    <string name="text_total_deal">Общий оборот</string>
+    <string name="text_total_entrust">Общая комиссия</string>
+    <string name="text_turnover">Сумма транзакции</string>
+    <string name="text_24_change">Объем</string>
+    <string name="text_actual_deal">Дело сделано</string>
+    <string name="marketPrice">рыночная цена</string>
+
+    <string-array name="text_type">
+        <item>Лимитный ордер</item>
+        <item>Рыночный порядок</item>
+    </string-array>
+    <string-array name="text_type_array">
+        <item>отменить выбор</item>
+        <item>Лимитный ордер</item>
+        <item>Рыночный порядок</item>
+    </string-array>
+    <string-array name="text_type_param">
+        <item>отменить выбор</item>
+        <item>LIMIT_PRICE</item>
+        <item>РЫНОЧНАЯ ЦЕНА</item>
+    </string-array>
+    <string-array name="text_direction">
+        <item>отменить выбор</item>
+        <item>Купить</item>
+        <item>Продавать</item>
+    </string-array>
+    <string name="bhb_deduct">Используйте BHB для вычета комиссии за обработку</string>
+    <string name="dialog_cancel">Не используй</string>
+    <string name="dialog_confirm">использовать</string>
+
+    <!-- 撤销-->
+    <string name="text_repeal">Отозвать</string>
+    <string name="text_wei_price">Комиссионная цена</string>
+    <string name="dialog_one_title">Подтверждение отмены заказа</string>
+    <string name="dialog_one_one">Вы подтверждаете отмену заказа?</string>
+    <string name="dialog_one_two">Отменить заказ</string>
+    <string name="dialog_one_cancel">Отмена</string>
+    <string name="dialog_msg_one">Цена комиссии:</string>
+    <string name="dialog_msg_two">Общая комиссия:</string>
+    <string name="dialog_msg_three">Доверительная сумма:</string>
+    <string name="dialog_msg_four">категория:</string>
+    <string name="dialog_sure">Конечно</string>
+    <string name="dialog_two_title_buy">Комиссионная покупка</string>
+    <string name="dialog_two_title_sell">Партия на продажу</string>
+    <string name="dialog_three_title">Подтверждение заказа</string>
+    <string name="dialog_three_one">цена</string>
+    <string name="dialog_three_two">Количество покупок</string>
+    <string name="dialog_three_three">Общая покупка</string>
+    <string name="dialog_three_ones">цена продажи</string>
+    <string name="dialog_three_twos">Проданное количество</string>
+    <string name="dialog_three_threes">Всего распродажа</string>
+    <string name="dialog_three_msg">Напоминание: пожалуйста, подтвердите цену перед размещением заказа. После размещения заказа средства для этой транзакции будут заблокированы на хранении, будьте уверены, что купите.</string>
+    <!--K线图 收藏 -->
+    <string name="text_add_favorite">Добавить необязательно</string>
+    <string name="text_add_fail">добавить не удалось</string>
+    <string name="text_add_success">Добавлено успешно</string>
+    <string name="text_collected">собраны</string>
+    <string name="text_cancel_fail">Отмена не удалась</string>
+    <string name="text_cancel_success">Отменить успех</string>
+
+    <!--我的订单-->
+    <string name="order_done">завершенный</string>
+
+    <!--订单详情-->
+    <string name="orderdetail">Информация для заказа</string>
+    <string name="contact_with_me">Свяжитесь со мной</string>
+    <string name="order_status">Статус заказа</string>
+    <string name="Payment_countdown">Обратный отсчет платежа</string>
+    <string name="order_information">запросить информацию</string>
+    <string name="Transaction_object">Торговые партнеры</string>
+    <string name="Order_number">Номер заказа</string>
+    <string name="transaction_price">Торговая цена</string>
+    <string name="transactions_Number">Количество транзакций</string>
+    <string name="Trading_time">час транзакции</string>
+    <string name="Transaction_amount">Сумма транзакции</string>
+    <string name="payment_information">Платежная информация</string>
+    <string name="paymentTip">Пользователь еще не добавил учетную запись Alipay</string>
+    <string name="paymentTip2">Пользователь еще не добавил учетную запись WeChat.</string>
+    <string name="paymentTip3">Пользователь еще не добавил счет банковской карты</string>
+    <string name="order_release">Выпуск заказа</string>
+    <string name="Payment_done">оплата завершена</string>
+    <string name="Cancel_order">отменить заказ</string>
+    <string name="paymentTip4">Есть вопросы по этому заказу?</string>
+    <string name="paymentTip5">Нажмите меня, чтобы подать апелляцию</string>
+    <string name="Download_failed">Загрузка не удалась</string>
+    <string name="paymentTip6">Пожалуйста, введите пароль транзакции</string>
+    <string name="Warm_prompt">Советы</string>
+    <string name="paymentTip7">Вы собираетесь отменить этот заказ. Продолжить?</string>
+    <string name="paymentTip8">Вы уверены, что заплатили?</string>
+    <string name="paymentTip9">Вы собираетесь обжаловать заказ. Продолжить?</string>
+    <string name="paymentTip10">Продолжать</string>
+
+    <!--C2c-->
+    <string name="text_buy_coin">Купить в</string>
+    <string name="text_sale_coin">Продавать</string>
+    <string name="text_no_order">Нет данных…</string>
+    <string name="text_chu_sho">продавать</string>
+    <string name="text_gou_mai">Купить</string>
+    <string name="text_much_buy">Сколько мне нужно купить?</string>
+    <string name="text_much_sale">Сколько мне нужно продать?</string>
+    <string name="text_to_login">Чтобы залогиниться</string>
+    <string name="text_deal_num">Количество транзакций </string>
+    <string name="text_surplus_num">Оставшееся количество </string>
+    <string name="text_quota">Предел</string>
+    <string name="text_quota2">Квота:</string>
+    <string name="text_app_rate">Выгодная ставка</string>
+
+    <string name="text_deal_his">Исторические транзакции</string>
+    <string name="text_ad_mes">Рекламное сообщение:</string>
+    <string name="text_warn">Напоминание о транзакции</string>
+    <string name="text_warn_one">1. Пожалуйста, узнайте больше о транзакционной информации продавца перед торговлей.</string>
+    <string name="text_warn_two">2. Пожалуйста, общайтесь через платформу и ведите соответствующие записи чата.</string>
+    <string name="text_warn_three">3. Если у вас возникнет спор по транзакции, помогите решить проблему через правый верхний угол страницы платформы.</string>
+
+    <!--发布购买广告-->
+    <string name="text_ad_change">Редактировать объявления</string>
+    <string name="text_change">Исправлять</string>
+    <string name="text_ad_title">Разместите объявление о покупке</string>
+    <string name="text_ad_titles">Объявление о продаже</string>
+    <string name="text_ad_select">пожалуйста, выбери</string>
+    <string name="text_ad_bi">Выберите Валюту</string>
+    <string name="text_ad_place">место расположения</string>
+    <string name="text_ad_type">Тип валюты</string>
+    <string name="text_ad_guo">Автоматический выбор по стране</string>
+    <string name="text_ad_price_type">Тип цены</string>
+    <string name="text_ad_price_one">Измененная цена</string>
+    <string name="text_ad_price_two">Цена в реальном времени</string>
+    <string name="text_ad_yi_jia">Премиум</string>
+    <string name="text_ad_yi_one">По фиксированной цене вводить премию не нужно</string>
+    <string name="text_ad_yi_two">Коэффициент вторичного эффекта на основе рыночной цены</string>
+    <string name="text_ad_jiao_yi">Торговая цена</string>
+    <string name="text_ad_jiao_one">Пожалуйста, введите цену сделки</string>
+    <string name="text_ad_jiao_two">Автоматический расчет на основе рыночной цены и премии</string>
+    <string name="text_ad_min">Минимальная сумма</string>
+    <string name="text_ad_min_msg">Минимальный лимит для каждой транзакции</string>
+    <string name="text_ad_max">Максимальная сумма</string>
+    <string name="text_ad_max_msg">Максимальный лимит на транзакцию</string>
+    <string name="text_ad_buy_num">Количество для покупки</string>
+    <string name="text_ad_sell_num">Проданное количество</string>
+    <string name="text_ad_buy_num_msg">Количество транзакций</string>
+    <string name="text_ad_shou">способ оплаты</string>
+    <string name="text_ad_fu_time">истечение срока оплаты</string>
+    <string name="text_ad_fu_hint">Пожалуйста, выберите срок оплаты</string>
+    <string name="text_ad_minu">минута</string>
+    <string name="text_ad_money">Пароль фонда</string>
+    <string name="text_ad_money_hint">Пожалуйста, введите пароль фонда</string>
+    <string name="text_ad_hui_fu">Следует ли отвечать автоматически</string>
+    <string name="text_ad_y">да</string>
+    <string name="text_ad_n">нет</string>
+    <string name="text_ad_zi_dong">Содержание автоответчика</string>
+    <string name="text_ad_zi_dong_hint">Пожалуйста, введите содержание автоответчика</string>
+    <string name="text_ad">Рекламное сообщение</string>
+    <string name="text_ad_hint">Пожалуйста, введите рекламное сообщение</string>
+    <string name="text_fa_bu">выпуск</string>
+    <string name="text_ad_fu_kuan">Пожалуйста, выберите способ оплаты</string>
+
+    <string name="text_ad_entity">Неполная рекламная информация!</string>
+    <string name="minLimitTip">Минимальная сумма не должна быть меньше 100CNY.</string>
+    <string name="maxLimitTip">Максимальная сумма не должна превышать</string>
+    <!--安全中心-->
+    <string name="gesturesPassword">Пароль с помощью жеста</string>
+    <string name="gesturesPassThirdPartTip6">Подключено не менее четырех точек, введите повторно</string>
+    <string name="gesturesPassThirdPartTip7">Пожалуйста, нарисуйте пароль жеста еще раз</string>
+    <string name="set_up_success">Успешно установлен</string>
+    <string name="Abolish_success">Отменить успех</string>
+    <string name="Password_error">неправильный пароль</string>
+
+    <!--设置-->
+    <string name="language">языковые настройки</string>
+    <string name="feed_back">Обратная связь</string>
+    <string name="about_us">о нас</string>
+    <string name="simplifiedChinese">Упрощенный китайский</string>
+    <string name="Japanese">японский язык</string>
+    <string name="versionUpdateTip">Нет последней версии, не нужно обновлять</string>
+    <string name="versionUpdateTip2">Вы хотите начать обновление сейчас?</string>
+    <string name="versionUpdateTip3">Адрес загрузки не существует!</string>
+    <string name="versionUpdateTip4">скачивание</string>
+    <string name="versionUpdateTip5">Скачивание ...</string>
+    <string name="yes">да</string>
+    <string name="no">нет</string>
+    <!--关于我们-->
+    <string name="gongsijianjie">профиль компании</string>
+    <string name="weixinkefu">Служба поддержки WeChat</string>
+
+    <string name="kefu">обслуживание клиентов</string>
+
+    <!--切换用户-->
+
+    <!--意见反馈-->
+    <string name="feed_message">Нам очень важно ваше мнение!</string>
+    <string name="feed_et_hint">Оставляйте свои ценные комментарии, чтобы помочь нам стать лучше!</string>
+    <string name="feed_et_number_email">Номер мобильного телефона / электронная почта (необязательно)</string>
+
+    <!--钱包管理-->
+    <string name="detail">Деталь</string>
+    <string name="searchAssets">Искать активы</string>
+    <string name="hidden0Currency">Монеты скрыты как 0</string>
+    <string name="notRaiseMoneyTip">Платформа не поддерживает ввод и вывод средств.</string>
+    <string name="availableCoin">Доступный</string>
+    <string name="freezeCoin">заморозить</string>
+    <string name="suocang">Будет выпущен</string>
+    <string name="mentionMoney">Изымать</string>
+    <string name="chargeMoney">Перезарядка</string>
+    <string name="matchMoney">пара</string>
+    <string name="activityexchange">Погашение активности</string>
+    <string name="ctcbuy">C2C купить</string>
+    <string name="ctcsell">C2C продать</string>
+    <string name="noAddAddressTip">Адрес без депозита, пожалуйста, добавьте его на компьютер</string>
+    <string name="type">тип</string>
+    <string name="amount">количество</string>
+    <string name="poundage">Плата за обработку</string>
+    <string name="detailTableViewTip">Нет истории транзакций</string>
+    <string name="MatchAmount">Количество пар</string>
+    <string name="MaxMatchAmount">Максимальное количество пар</string>
+    <string name="mentionMoneyAddress">Адрес для вывода</string>
+    <string name="top_up">Перезарядка</string>
+    <string name="withdrawal">изымать</string>
+    <string name="transfer">перечислить</string>
+    <string name="coinCurrencyTrading">Валютная операция</string>
+    <string name="FiatMoneyBuy">Покупка фиатной валюты</string>
+    <string name="FiatMoneySell">Продажа фиатной валюты</string>
+    <string name="activitiesReward">Награда за деятельность</string>
+    <string name="promotionRewards">Награда за продвижение</string>
+    <string name="shareOutBonus">Дивиденды</string>
+    <string name="vote">голосование</string>
+    <string name="ArtificialTop_up">Ручная подзарядка</string>
+
+
+    <!--充币 提币-->
+    <string name="savePhoto">Сохраните QR-код в альбоме</string>
+    <string name="copyAddress">Копировать адрес</string>
+    <string name="unChargeMoneyTip1">Адрес без депозита</string>
+    <string name="inputAddAdress">Пожалуйста, введите или выберите адрес</string>
+    <string name="accountNum">Количество прибытия</string>
+    <string name="addMoneyTip">Плата за обработку должна быть в размере</string>
+    <string name="addMoneyTip2">Минимальная сумма вывода</string>
+
+
+    <!--我的广告-->
+    <string name="grounding">Сейчас на полке</string>
+    <string name="shelved">Был удален</string>
+    <string name="limit">Предел</string>
+
+
+    <!--我的信息-->
+    <string name="account_settings">Настройки аккаунта</string>
+    <string name="photo">Изображение профиля</string>
+    <string name="binding_phone">Привязать номер мобильного телефона</string>
+    <string name="binding_email">Привязать почтовый ящик</string>
+    <string name="binding_account">Задолженность на счетах</string>
+    <string name="login_password">логин Пароль</string>
+    <string name="capital_password">Пароль фонда</string>
+    <string name="capital_passwordTip">Пожалуйста, введите пароль фонда</string>
+    <string name="id_credit">Проверено</string>
+    <string name="bound">Исправлять</string>
+    <string name="bound2">Был установлен</string>
+    <string name="unbound">Несвязанный</string>
+    <string name="had_set">Исправлять</string>
+    <string name="not_set">Не задано</string>
+    <string name="verification">проверено</string>
+    <string name="unverified">не сертифицирован</string>
+    <string name="creditting">на рассмотрении</string>
+    <string name="creditfail">Ошибка аудита</string>
+    <string name="ali_account">Счет Alipay</string>
+    <string name="weichat_account">Аккаунт WeChat</string>
+    <string name="unionpay_account">Номер счета банковской карты</string>
+    <string name="unionpay_accountTip">Пожалуйста, введите номер банковской карты</string>
+    <string name="unionpay_accountTip2">Пожалуйста, введите номер банковской карты еще раз</string>
+    <string name="QRcode_for_receivables">Получение QR-кода</string>
+    <string name="alipay_binding">Привязка Alipay</string>
+    <string name="bank_card_binding">Привязка банковской карты</string>
+    <string name="bank">банковский счет</string>
+    <string name="account_opening_branch">Отделение открытия счета</string>
+    <string name="account_opening_branchTip">Пожалуйста, войдите в филиал для открытия счета</string>
+    <string name="confirm_cardnumber">Подтвердите номер карты</string>
+    <string name="diff_cardnumber">Несоответствующие номера банковских карт</string>
+    <string name="weChat_binding">Привязка WeChat</string>
+    <string name="binding">Связывать</string>
+
+
+    <!--登录-->
+    <string name="login">Авторизоваться</string>
+    <string name="regist">регистр</string>
+    <string name="username">Счет</string>
+    <string name="username_shuru">Пожалуйста, введите ваш номер телефона / адрес электронной почты</string>
+
+    <string name="password">пароль</string>
+    <string name="password_shuru">Пожалуйста, введите пароль</string>
+    <string name="forgot_password">забыть пароль?</string>
+    <string name="goto_regist">Войти Сейчас</string>
+    <string name="goto_login">войти в систему немедленно</string>
+    <string name="no_zhanghao">Нет учетной записи BIZZAN?</string>
+    <string name="yes_zhanghao">У вас уже есть аккаунт BIZZAN</string>
+
+    <!--注册-->
+    <string name="email_sign_up">Регистрация электронной почты</string>
+
+    <string name="phone_sign_up">Регистрация номера мобильного телефона</string>
+    <string name="phone_number">номер мобильного телефона</string>
+    <string name="send_code">Отправьте проверочный код</string>
+    <string name="re_send">Повторно приобрести</string>
+    <string name="phone_code">СМС проверочный код</string>
+    <string name="email_code">Код подтверждения электронной почты</string>
+    <string name="repeat_password">Повторите пароль</string>
+    <string name="phone_not_correct">номер телефона неверный</string>
+    <string name="phone_not_correct_email">Неверный почтовый ящик</string>
+    <string name="pwd_diff">Два пароля несовместимы!</string>
+    <string name="code">Проверочный код</string>
+    <string name="code_shuru">Пожалуйста, введите код подтверждения телефона</string>
+    <string name="code_shuru_email">Пожалуйста, введите код подтверждения электронной почты</string>
+    <string name="code1_shuru">Пожалуйста, введите код приглашения</string>
+
+
+    <!--忘记密码-->
+    <string name="email">Почта</string>
+    <string name="email_retrieve">Подтверждение по элетронной почте</string>
+    <string name="phone_retrieve">Забыли пароль</string>
+    <string name="email_diff">Неправильный формат электронной почты</string>
+
+
+    <!--充币-->
+    <string name="copy_success">Скопировано в буфер обмена!</string>
+    <!--关于我们-->
+    <string name="about_1">
+Международная платформа для торговли цифровыми зашифрованными активами BIZZAN - это комплексная платформа для торговли цифровыми активами. Мы обладаем ведущими техническими возможностями, высококачественным обслуживанием клиентов и хорошим пользовательским интерфейсом, предоставляя бесплатную платформу онлайн-обмена для большинства энтузиастов цифровой валюты. \ n \ n
+Международная платформа для торговли цифровыми зашифрованными активами BIZZAN также предоставляет комплексные услуги блокчейна, включая планирование технических документов для цифровых валют, настройку алгоритмов шифрования, исследования и разработки цифровых валют, а также запуск торговой платформы. \ n \ n
+Зарубежные операционные центры международной платформы для торговли цифровыми зашифрованными активами BIZZAN были открыты в Сингапуре, Камбодже и Маршалле. Есть три внутренних офиса в Пекине, Чжэнчжоу и Шэньчжэне; штаб-квартира в Китае находится в международном парке информационной индустрии Хайнань Линшуй Циншуйвань. \ п</string>
+    <string name="about_2">Текущее развитие цифровых активов идет полным ходом, и в нем есть как хорошее, так и плохое. BIZZAN будет проверять высококачественные цифровые активы, обращать внимание на прозрачность и структуру управления проектом на основе критериев отбора, сформированных собственной рейтинговой системой, ссылаться на решения рыночных инвесторов и совместно исследовать ценность высококачественных цифровые активы. \ nНаша философия: создать высококачественную экологическую почву для распространения ценностей и совместного выращивания с каждым членом, который свободно собирается здесь. \ п</string>
+    <string name="about_3">Цель BIZZAN - создать относительно децентрализованную торговую платформу. Операционная среда платформы развивается безопасным, справедливым и надежным образом, является инновационной и повторяемой и соответствует тенденциям социального прогресса и развития.</string>
+
+    <string-array name="home_two_top_tab">
+        <item>По желанию</item>
+        <item>USDT</item>
+        <item>BTC</item>
+        <item>ETH</item>
+    </string-array>
+
+    <string-array name="home_six_top_tab">
+        <item>Открыть позицию</item>
+        <item>Ликвидация</item>
+    </string-array>
+
+    <string-array name="home_seven_top_tab">
+        <item>Прошлые результаты</item>
+        <item>Рынок в реальном времени</item>
+    </string-array>
+
+    <string-array name="k_line_tab">
+        <item>Совместное времяпровождение</item>
+        <item>1 минута</item>
+        <item>5 минут</item>
+        <item>1 час</item>
+        <item>1 день</item>
+        <item>30 минут</item>
+        <item>1 неделя</item>
+        <item>Январь</item>
+    </string-array>
+
+    <string-array name="k_line_tab_option">
+        <item>Совместное времяпровождение</item>
+        <item>1 минута</item>
+        <item>5 минут</item>
+        <item>30 минут</item>
+        <item>1 час</item>
+        <item>1 день</item>
+    </string-array>
+
+
+    <string-array name="order_status">
+        <item>Неоплаченный</item>
+        <item>Оплаченный</item>
+        <item>завершенный</item>
+        <item>Отменено</item>
+        <item>Привлекательный</item>
+    </string-array>
+
+    <string-array name="ctc_payType">
+        <item>банковская карта</item>
+        <item>Alipay</item>
+        <item>WeChat Pay</item>
+    </string-array>
+
+    <string-array name="ctc_payTypeBank">
+        <item>банковская карта</item>
+    </string-array>
+
+    <string-array name="bank_name">
+
+        <item>ICBC</item>
+        <item>Сельскохозяйственный банк Китая</item>
+        <item>Китайский строительный банк</item>
+        <item>Почтовый сберегательный банк Китая</item>
+        <item>Торговый Банк Китая</item>
+        <item>Банк Китая</item>
+        <item>Банк Коммуникаций</item>
+        <item>CITIC Bank</item>
+        <item>HSBC Банк</item>
+        <item>China Minsheng Bank</item>
+        <item>China Guangfa Bank</item>
+        <item>Ping An Bank</item>
+        <item>Индустриальный банк</item>
+        <item>Шанхайский банк развития Пудун</item>
+        <item>Zheshang Bank</item>
+        <item>Бохайский банк</item>
+        <item>Постоянно растущий банк</item>
+        <item>Ситибанк</item>
+        <item>Standard Chartered Bank</item>
+        <item>HSBC Банк</item>
+        <item>China Everbright Bank</item>
+        <item>Шанхайский банк</item>
+        <item>Банк Цзянсу</item>
+        <item>Банк Чунцина</item>
+        <item>Банк Тяньцзинь</item>
+        <item>Банк Сямэнь</item>
+        <item>городской коммерческий банк</item>
+        <item>Сельский коммерческий банк</item>
+        <item>Huishang Bank</item>
+    </string-array>
+
+    <string-array name="timeLimit">
+
+        <item>15 минут</item>
+        <item>30 минут</item>
+        <item>45 минут</item>
+        <item>60 минут</item>
+
+    </string-array>
+
+
+    <string name="bid">Купить</string>
+    <string name="number">количество</string>
+    <string name="number2">количество:</string>
+    <string name="price">цена</string>
+    <string name="selling">Заказ на продажу</string>
+    <string name="time">время</string>
+    <string name="direction">направление</string>
+
+
+    <string-array name="k_line_depth">
+        <item name="depth">глубина</item>
+        <item name="font_kline_volume">заключать сделку</item>
+    </string-array>
+    <string-array name="exchange_type">
+        <item name="no_select">отменить выбор</item>
+        <item name="top_up">Перезарядка</item>
+        <item name="withdrawal">изымать</item>
+        <item name="transfer">перечислить</item>
+        <item name="coinCurrencyTrading">Валютная операция</item>
+        <item name="FiatMoneyBuy">Внебиржевая покупка</item>
+        <item name="FiatMoneySell">Внебиржевые продажи</item>
+        <item name="activitiesReward">Награда за деятельность</item>
+        <item name="promotionRewards">Награда за продвижение</item>
+        <item name="shareOutBonus">Дивиденды</item>
+        <item name="vote">голосование</item>
+        <item name="ArtificialTop_up">Ручная подзарядка</item>
+        <item name="match">раздача</item>
+        <item name="Activity_buy">Погашение активности</item>
+        <item name="ctc_buy">СТС купить</item>
+        <item name="ctc_sell">CTC продать</item>
+
+        <item name="red_out">Выдан красный конверт</item>
+        <item name="red_in">Коллекция красных конвертов</item>
+        <item name="withdrawcode_out">Код вывода</item>
+        <item name="withdrawcode_in">Пополнение кода вывода</item>
+        <item name="contract_fee">Плата за бессрочный контракт</item>
+        <item name="contract_proit">Прибыль по бессрочному контракту</item>
+        <item name="contract_loss">Убытки по бессрочным контрактам</item>
+        <item name="option_fail">Прогнозировать срыв контракта</item>
+        <item name="option_fee">Прогноз комиссии по контракту</item>
+        <item name="option_reward">Прогноз бонуса контракта</item>
+
+    </string-array>
+    <!-- TODO: 以下是新加的 -->
+
+    <!--    登录-->
+    <string name="input_account_password">Пожалуйста, введите пароль вашей учетной записи!</string>
+    <string name="login_register">войти Зарегистрироваться</string>
+    <!--    手势验证-->
+    <string name="hint">намекать</string>
+    <string name="forget_pwd">Забыли пароль жеста, вам нужно снова войти в систему!</string>
+    <string name="go_login">Перейти к авторизации</string>
+    <string name="least_four_dot">Подключено не менее 4 точек, введите заново</string>
+    <string name="pwd_ok">Пароль правильный</string>
+    <string name="input_gesture_pwd">Пожалуйста, введите пароль жеста</string>
+    <string name="forget_gesture_pwd">Забыли пароль жеста?</string>
+    <string name="open_gesture">В целях безопасности ваших средств рекомендуется перейти в [Мой] -&gt; [Настройки безопасности] -&gt; [Пароль жестов], чтобы включить функцию жестового пароля!</string>
+    <string name="no_hint">Больше не напоминать</string>
+    <string name="photo_album">Фотоальбом</string>
+
+    <!--    主页-->
+    <string name="Professional_contract">Профессиональный контракт</string>
+    <string name="Option_contract">Опционный контракт</string>
+    <string name="input_direction">Пожалуйста, введите направление</string>
+    <string name="input_trading">Пожалуйста, введите торговую пару</string>
+    <string name="input_type">Пожалуйста, введите тип</string>
+    <string name="start_stop_time">Время начала и окончания</string>
+    <string name="reset">Перезагрузить</string>
+    <string name="questions_guides_information">Вопрос / Руководство / Информация</string>
+    <string name="news_events_information">Новости / Мероприятия / Информация</string>
+    <string name="announcement_center">объявление</string>
+    <string name="money_in_out">Пополнение / снятие юаней</string>
+    <string name="up_announcement">Увеличить список</string>
+    <string name="down_announcement">Отклоняющийся список</string>
+    <string name="FiatMoney">Фиатная валюта</string>
+    <string name="input_coin">Пожалуйста, введите валюту</string>
+    <string name="stop_time_create_time">Время начала и окончания - это время, когда начисляется комиссия.</string>
+    <string name="receiving_set">Настройки коллекции</string>
+
+    <!--    我的-->
+    <string name="my_input_name">пожалуйста, введите ваше настоящее имя</string>
+    <string name="my_input_id">Пожалуйста, введите идентификационный номер</string>
+    <string name="my_no_uploading">Фото на документы</string>
+    <string name="my_no_pass">Причины отказа от проверки:</string>
+    <string name="tv_coins">Валютный счет</string>
+    <string name="tv_constract">Бессрочная учетная запись</string>
+
+    <string name="autonym1">Дождитесь обзора!</string>
+    <string name="autonym2">Настоящее имя подтверждено!</string>
+    <string name="autonym3">Срок действия пользователя истек, пожалуйста, войдите снова</string>
+    <string name="help_centre">помощь</string>
+    <string name="often_issue">Общая проблема</string>
+    <string name="new_guide">Руководство для начинающих</string>
+    <string name="deal_guide">Руководство по трейдингу</string>
+    <string name="currency_data">Информация о валюте</string>
+    <string name="market_technology">Рыночные технологии</string>
+    <string name="clause_protocol">Соглашение об условиях</string>
+    <string name="tv_else">разное</string>
+    <string name="bank_card_name">Название банковской карты</string>
+    <string name="bank_card_phone">Номер банковской карты</string>
+
+    <string name="my_invite">Мое приглашение</string>
+    <string name="my_invite_link">Моя пригласительная ссылка</string>
+    <string name="one_friend">Друг первого уровня</string>
+    <string name="two_friend">Друг второго уровня</string>
+    <string name="commission_revenue">Комиссионный доход</string>
+    <string name="partnership_level">Уровень партнерства</string>
+    <string name="legal_coin_money">Депозит в фиатной валюте</string>
+    <string name="one_message">Персональная информация</string>
+
+    <string name="copylink">копировать ссылку</string>
+    <string name="saveImage">сохранить изображение</string>
+    <string name="savelocally">Сохранено локально</string>
+
+
+    <!-- C2C -->
+    <string name="tv_wait_order">Отложенный ордер</string>
+    <string name="tv_already_order">Заявка принята</string>
+    <string name="tv_now_payment">Немедленная оплата</string>
+    <string name="tv_payment">Оплаченный</string>
+    <string name="tv_succee">завершенный</string>
+    <string name="tv_cancel">Отменено</string>
+    <string name="text_good">Хвалить</string>
+    <string name="buy_usdt">Купить USDT</string>
+    <string name="sell_usdt">Продать USDT</string>
+    <string name="buy_price">Цена покупки:</string>
+    <string name="buy_number">Количество для покупки:</string>
+    <string name="buy_type">способ оплаты:</string>
+    <string name="buy_money">Сумма расчета:</string>
+    <string name="already_buy">После оформления заказа, пожалуйста, завершите оплату в течение 30 минут и отметьте заказ как «оплаченный».</string>
+    <string name="sell_price">Цена продажи:</string>
+    <string name="sell_number">Проданное количество:</string>
+    <string name="sell_type">способ оплаты:</string>
+    <string name="deal_notice">Уведомление о транзакции</string>
+
+    <!--    订单-->
+    <string name="order_time">время заказа</string>
+    <string name="settlement_amount">Итого поселение</string>
+    <string name="Payment_receipt_account">Платежный / получающий счет</string>
+    <string name="gather_code">Получение кода</string>
+    <string name="account_paid_tab">Отметить как оплачено</string>
+    <string name="remove_order">Отменить заказ</string>
+
+    <!--合约-->
+    <string name="contract">договор</string>
+    <string name="text_open_many">Открыть долго</string>
+    <string name="text_open_null">Открытое пространство</string>
+    <string name="text_flatmore">Пиндо</string>
+    <string name="text_flatnull">Плоский воздух</string>
+    <string name="text_all_model">Режим всего склада</string>
+    <string name="text_chase_model">Склад за складом</string>
+    <string name="text_limit_entrust">Лимитный ордер</string>
+    <string name="text_Market_entrust">Рыночный порядок</string>
+    <string name="text_plan_entrust">Плановая комиссия</string>
+    <string name="text_hold">Текущая позиция</string>
+    <string name="text_current_entrust">Текущая комиссия</string>
+    <string name="text_history_entrust">Историческая комиссия</string>
+    <string name="text_entrust_details">Детали комиссии</string>
+    <string name="text_clear">Отменить заказ</string>
+    <string name="text_entrust_type">Тип комиссии</string>
+    <string name="text_enter_price_constract">Комиссионная цена</string>
+    <string name="text_trigger_price_constract">Цена срабатывания</string>
+    <string name="text_transaction_price">окончательная цена</string>
+    <string name="text_guarantee_money">Допуск</string>
+    <string name="text_entrust_number">Количество заказов</string>
+    <string name="text_leverage">Использовать</string>
+    <string name="text_earnings">доход</string>
+    <string name="text_earnings_rate">норма прибыли</string>
+    <string name="text_inventory">Открытый интерес</string>
+    <string name="text_Amount">Можно выровнять</string>
+    <string name="text_average_open">Средняя цена открытия</string>
+    <string name="text_Current_margin">Текущая маржа</string>
+    <string name="text_margin_rate">Маржа</string>
+    <string name="text_compute">Расчетная прибыль и убыток</string>
+    <string name="ent_status1">Ввод в эксплуатацию</string>
+    <string name="ent_status2">Аннулировано</string>
+    <string name="ent_status3">Делегирование не удалось</string>
+    <string name="ent_status4">Успешно сдан в эксплуатацию</string>
+    <string name="ent_statusblast">Ликвидация</string>
+    <string name="text_open_flat">Открытие / закрытие позиции</string>
+    <string name="text_open">Открыть позицию</string>
+    <string name="text_flat">Ликвидация</string>
+    <string name="buyOpenmore">Купить открытую длинную позицию</string>
+    <string name="sellOpennull">Продать коротко</string>
+    <string name="buyflatnull">Купить короткую</string>
+    <string name="sellflatmore">Продавать больше</string>
+    <string name="Openmore">Можно открыть еще:</string>
+    <string name="Opennull">Можно открыть:</string>
+    <string name="flatnull">Короткие позиции можно закрывать:</string>
+    <string name="flatmore">Длинные позиции можно закрывать:</string>
+    <string name="zhang">Лист</string>
+    <string name="text_limit">Лимитный ордер</string>
+    <string name="text_Market">Рыночный порядок</string>
+    <string name="tv_select_condition">Пожалуйста, выберите критерии фильтрации</string>
+    <string name="tv_select_start_time">Пожалуйста, выберите время начала</string>
+    <string name="tv_select_finish_time">Пожалуйста, выберите время окончания</string>
+
+    <string name="input_big_buy">Количество на входе превышает количество, доступное для покупки!</string>
+    <string name="find_error">Произошла ненормальная ошибка!</string>
+    <string name="put_list_ok">Отложенный ордер успешен</string>
+    <string name="more_head">длинная</string>
+    <string name="null_head">Короткий</string>
+    <string name="remove_entrust">Успешный отзыв комиссии</string>
+    <string name="default_market">Комиссионная цена по умолчанию - рыночная цена.</string>
+    <string name="input_price_number">Пожалуйста, введите цену и количество</string>
+    <string name="input_ok_buy_number">Пожалуйста, введите правильное количество покупки</string>
+    <string name="input_ok_buy_price">Пожалуйста, введите правильную цену покупки</string>
+    <string name="input_ok_buy_sum">Пожалуйста, введите правильную общую сумму покупки</string>
+    <string name="input_ok_sell_number">Пожалуйста, введите правильное проданное количество</string>
+    <string name="input_ok_sell_price">Пожалуйста, введите правильную продажную цену</string>
+
+
+    <string name="input_entrust_price_number">Пожалуйста, введите комиссионную цену и количество</string>
+    <string name="number_big_zero">Количество заказа должно быть больше 0</string>
+    <string name="input_ok_entrust_price">Пожалуйста, введите правильную комиссию</string>
+    <string name="input_number">Пожалуйста, введите количество</string>
+    <string name="entrust_num_btc">Партия (BTC)</string>
+    <string name="entrust_ok_btc">Объем (BTC)</string>
+    <string name="price_btc">Цена (BTC)</string>
+    <string name="number_btc">Количество (BTC)</string>
+    <string name="entrust_money">Сумма комиссии</string>
+    <string name="entrust_price">Цена комиссии:</string>
+    <string name="usdt_account">Счет в USDT</string>
+    <string name="usable">Доступный:</string>
+    <string name="vendibility">Доступно для продажи:</string>
+    <string name="one_zhang">1 лист = </string>
+    <string name="select_multiple">Выбрать несколько</string>
+
+
+    <!--钱包管理-->
+    <string name="tv_bi">Выберите Валюту</string>
+    <string name="notChargeMoneyTip">Платформа не поддерживает депозиты</string>
+    <string name="notMentionMoneyTip">Платформа не поддерживает снятие средств</string>
+
+    <string name="red_out">Выдан красный конверт</string>
+    <string name="red_in">Коллекция красных конвертов</string>
+    <string name="withdrawcode_out">Код вывода</string>
+    <string name="withdrawcode_in">Пополнение кода вывода</string>
+    <string name="contract_fee">Плата за бессрочный контракт</string>
+    <string name="contract_proit">Прибыль по бессрочному контракту</string>
+    <string name="contract_loss">Убытки по бессрочным контрактам</string>
+    <string name="option_fail">Прогнозировать срыв контракта</string>
+    <string name="option_fee">Прогноз комиссии по контракту</string>
+    <string name="option_reward">Прогноз бонуса контракта</string>
+
+    <!--充币 提币-->
+    <string name="charge_record">Запись о депозите</string>
+    <string name="no_remark">Без замечаний</string>
+    <string name="now_link">соединение</string>
+    <string name="node">узел</string>
+    <string name="rush1">Минимальная сумма пополнения</string>
+    <string name="rush2">Пополнения меньше минимальной суммы не будут зачислены на счет.</string>
+    <string name="rush3">Пожалуйста, не пополняйте счета за невалютные активы по указанному выше адресу, в противном случае активы не будут возвращены.</string>
+    <string name="rush4">После пополнения счета на указанный выше адрес вам необходимо подтвердить весь сетевой узел блокчейна. Как правило, основная сеть блокчейна будет зачислена после трех подтверждений сети.</string>
+    <string name="rush5">Ваш адрес для пополнения счета не будет часто меняться, вы можете пополнить счет; в случае каких-либо изменений мы постараемся уведомить вас с помощью объявлений на веб-сайте или по электронной почте.</string>
+    <string name="rush6">Убедитесь, что операционная среда безопасна, чтобы предотвратить подделку или утечку информации.</string>
+    <string name="no_rush">Адрес для пополнения счета отсутствует, пожалуйста, не пополняйте счет!</string>
+    <string name="save_ok">Успешно сохранено</string>
+    <string name="create_rush">Блокчейн генерирует адреса. Выйдите из интерфейса "Мои активы" и войдите снова позже.</string>
+    <string name="rush_address">Адрес депозита</string>
+    <string name="rush_number">Количество пополнения</string>
+    <string name="Waiting_money">Ожидание выпуска монеты</string>
+    <string name="fail">Потерпеть поражение</string>
+    <string name="mention_money_record">Запись о выводе</string>
+    <string name="charge_money_attention">Пожалуйста, введите примечания (Памятка) при подзарядке</string>
+    <string name="charge_money_notification">• Не пополняйте счета за невалютные активы по указанному выше адресу, в противном случае активы не будут возвращены. \ n • После пополнения счета на указанный выше адрес вам необходимо подтвердить весь сетевой узел блокчейна. Как правило, основная сеть блокчейна будет зачислена после трех подтверждений сети. \ n • Ваш адрес для пополнения счета не будет часто меняться, вы можете пополнить счет; в случае каких-либо изменений мы постараемся уведомить вас с помощью объявлений на веб-сайте или по электронной почте. \ n • Убедитесь, что рабочая среда безопасна, чтобы предотвратить подделку или утечку информации.</string>
+    <string name="mention_money_time">Время вывода</string>
+    <string name="mention_money_number">Количество вывода</string>
+
+
+    <!--我的信息-->
+    <string name="input_Alipay">Пожалуйста, введите свой номер Alipay</string>
+    <string name="input_fund_pwd">Пожалуйста, введите правильный пароль фонда</string>
+    <string name="input_code">пожалуйста, введите проверочный код</string>
+    <string name="input_wechat_account">Пожалуйста, войдите в учетную запись WeChat</string>
+    <string name="input_qq_account">Пожалуйста, введите свой аккаунт QQ</string>
+    <!--登录-->
+    <string name="username_shuru_regist">Пожалуйста, введите номер телефона</string>
+    <string name="setting_gather_type">Укажите способ оплаты, убедитесь, что вы используете свою учетную запись на настоящее имя.</string>
+    <!--注册-->
+    <string name="email_shuru">пожалуйста, введите свой адрес электронной почты</string>
+    <!--    法币-->
+    <string name="status_1">Ждем, пока акцептатор примет заказ ...</string>
+    <string name="status_2">Заказчик принял заказ, пожалуйста, оплатите как можно скорее</string>
+    <string name="status_3">Ожидание, пока акцептант выдаст валюту ...</string>
+    <string name="status_4">Поздравляю! Заказ выполнен!</string>
+    <string name="status_5">Заказчик получил заказ и оплачивает ...</string>
+    <string name="status_6">Приемник оплатил, подтверждаем выдачу валюты ...</string>
+    <string name="transfer_to_account">Пожалуйста, переведите на следующую учетную запись получателя</string>
+    <string name="receive">На следующие счета будут поступать денежные переводы от получателя.</string>
+    <string name="timed_out">Срок действия заказа истек</string>
+    <string name="time_remaining">оставшееся время</string>
+    <string name="fen">Минуты</string>
+    <string name="miao">второй</string>
+    <string name="up_appeal">Подождите полчаса после оплаты, чтобы подать апелляцию</string>
+    <string name="replicated">Скопировано</string>
+    <string name="merchants_certification">Сертификация продавца</string>
+    <string name="apply_merchant">Подать заявку, чтобы стать бизнесом</string>
+    <string name="publish_advertising">Разместить объявление</string>
+    <string name="recheck">Пересмотреть</string>
+    <string name="legal_agreement1">Я прочитал и согласен</string>
+    <string name="legal_agreement2">«Соглашение с сертифицированным продавцом»</string>
+    <string name="legal_agreement3">Пользовательское Соглашение</string>
+    <string name="apply_immediately">подать заявку немедленно</string>
+    <string name="phone">мобильный телефон</string>
+    <string name="input_phone">Пожалуйста, введите номер телефона</string>
+    <string name="Currency_deposit">Валюта маржи</string>
+    <string name="deposit_number">Сумма маржи</string>
+    <string name="my_asset_attest">Сертификация личных цифровых активов</string>
+    <string name="number_asset_attest">Сертификат транзакции цифрового актива</string>
+    <string name="no_upload">Не загружено</string>
+    <string name="apply_for_loan">Подать заявку на сдачу</string>
+    <string name="quit_merchant">Подать заявку на выход из магазина</string>
+
+    <string name="to_logout">Вы выполняете операцию выхода из системы. После подтверждения отправки операции ее нельзя будет отменить. Вы уверены, что хотите это сделать? </string>
+    <string name="reason">Пожалуйста, укажите причину отмены</string>
+    <string name="reapply">Повторно подать заявку</string>
+    <string name="progress3">Модерируемый</string>
+    <string name="progress4">проверено</string>
+    <string name="progress5">Ошибка аудита</string>
+    <string name="progress8">Приостановка ожидает рассмотрения</string>
+    <string name="progress9">Не удалось проверить отмену</string>
+    <string name="progress10">Рассмотрение отмены прошло</string>
+
+    <!--    web-->
+    <string name="help">помощь</string>
+    <string name="details">Подробности</string>
+    <string name="web_url">bizzan.com</string>
+    <string name="web_tv1">Глобальная торговая платформа биткойнов</string>
+    <string name="web_tv2">Глобальная платформа для торговли цифровыми активами</string>
+    <string name="web_share">Поделиться</string>
+
+
+    <!--我的广告-->
+    <string name="up_shelf">Поставить на полку</string>
+    <string name="down_shelf">С полки</string>
+    <string name="Alipay">Alipay</string>
+    <string name="wechat">WeChat</string>
+    <string name="unionpay">UnionPay</string>
+    <string name="cause">причина</string>
+    <string name="up_picture">Пожалуйста, подтвердите, что вся информация введена и все фотографии загружены</string>
+    <string name="read_agreement">Пожалуйста, прочтите сначала соглашение и выберите читать</string>
+    <string name="message_list">Список сообщений</string>
+
+    <!--app升级提示-->
+    <string name="up_app">\ nУх! Приложение обновлено! \ nРекомендуется как можно скорее выполнить обновление до последней версии. Отказ выполнить обновление может повлиять на ваш опыт и финансовую безопасность!</string>
+
+    <!--关于我们-->
+    <string name="about_title1">\ nО BIZZAN \ n</string>
+    <string name="about_title2">\ nBIZZAN концепция \ n</string>
+    <string name="about_title3">\ nBIZZAN цель \ n</string>
+    <string name="about_title4">\ nСвяжитесь с нами \ n</string>
+    <string name="about_email">Почта: service@bizzan.com</string>
+    <string name="about_gang">Официальное сообщество BIZZAN</string>
+
+    <!--    身份认证-->
+    <string name="up_you_picture">Сделайте и загрузите фото на ваше удостоверение личности</string>
+    <string name="look_sample_graph">Нажмите, чтобы просмотреть образец изображения</string>
+
+    <!--    k线-->
+    <string name="high">высокий</string>
+    <string name="low">Низкий</string>
+
+    <string name="username_login">Счет</string>
+    <string name="username_shuru_login">Пожалуйста, введите ваш номер телефона / адрес электронной почты</string>
+
+
+    <string-array name="k_line_data">
+        <item>время</item>
+        <item>открыть</item>
+        <item>высокий</item>
+        <item>Низкий</item>
+        <item>Получать</item>
+        <item>Взлеты и падения</item>
+        <item>Изменение котировки</item>
+        <item>Объем</item>
+    </string-array>
+
+    <!--   期权 -->
+    <string name="option">Вариант</string>
+    <string name="text_use_balance">доступные средства</string>
+    <string name="text_current_delivery">Текущая доставка</string>
+    <string name="text_history_delivery">Историческое поселение</string>
+    <string name="text_buy_up_total">Общая цена покупки</string>
+    <string name="text_buy_down_total">Общая сумма выкупа</string>
+    <string name="text_my_storehouse">Моя открытая позиция</string>
+    <string name="text_look_up">Бычий</string>
+    <string name="text_look_down">Медвежий</string>
+    <string name="text_open_price">Цена открытия</string>
+    <string name="text_now_price">Текущая цена</string>
+    <string name="text_open_money">Сумма открытия</string>
+    <string name="text_forecast_direction">Направление прогноза</string>
+    <string name="text_forecast_result">результат прогноза</string>
+    <string name="text_bonuses">Количество бонусов</string>
+    <string name="text_open_fee">Плата за открытие</string>
+    <string name="text_reward_fee">Перекачивание</string>
+    <string name="please_select_number">Пожалуйста, выберите количество ставок</string>
+    <string name="use_money_dissatisfy">Недостаточный доступный баланс!</string>
+    <string name="nos">Первый</string>
+    <string name="expect">Ожидать</string>
+    <string name="forecast_cycle">Прогнозный период этого периода:</string>
+    <string name="underway">в ходе выполнения</string>
+    <string name="tv_open_time">Время открытия:</string>
+    <string name="tv_open_price">Цена открытия:</string>
+    <string name="tv_buy_up_total">Общая цена покупки:</string>
+    <string name="tv_receive_time">Время закрытия:</string>
+    <string name="tv_receive_price">Цена закрытия:</string>
+    <string name="tv_buy_down_total">Всего покупок и убытков:</string>
+
+
+    <string name="submit_ok">Отправлено успешно</string>
+    <string name="Account_rights">Баланс счета</string>
+    <string name="may_money">Доступная маржа</string>
+    <string name="use_money">Использованная маржа</string>
+    <string name="freeze_money">Маржа заморозки</string>
+    <string name="Wallet_Overturn">Передача активов</string>
+    <string name="tv_record">записывать</string>
+    <string name="tv_from">от</string>
+    <string name="tv_to">прибыть</string>
+    <string name="tv_constract_account">Счет с бессрочным контрактом</string>
+    <string name="tv_balance">Остаток средств</string>
+    <string name="tv_currency">Валюта</string>
+    <string name="tv_overturn_number">Количество переводов</string>
+    <string name="tv_input_overturn_number">Пожалуйста, введите сумму перевода</string>
+    <string name="tv_overturn">Перечислить</string>
+    <string name="tv_select_account">Выберите учетную запись</string>
+    <string name="tv_select_coin">Выберите Валюту</string>
+    <string name="tv_no_more">Больше не надо</string>
+    <string name="tv_switch_more">Пожалуйста, переключите сеть и попробуйте еще раз, иначе система обновляется и обслуживается (подробности о ходе обновления см. На официальном веб-сайте ПК).</string>
+    <string name="tv_no_network">Мобильная сеть не подключена, проверьте мобильную сеть или переключите сеть.</string>
+    <string name="tv_examine_network">Пожалуйста, проверьте мобильную сеть</string>
+    <string name="tv_quit">покидать</string>
+    <string name="tv_visit1">Разрешите LIFE доступ к разрешениям адресной книги, вы можете получить лучший опыт.</string>
+    <string name="tv_visit2">Разрешите LIFE открыть разрешение камеры, вы можете получить лучший опыт.</string>
+    <string name="tv_fill_number">Пожалуйста, укажите количество</string>
+    <string name="tv_uploading">загружено</string>
+    <string name="tv_affirm_uploading_picture">Пожалуйста, подтвердите, все ли фотографии загружены</string>
+    <string name="text_clear_fu_kuan">Пожалуйста, выберите способ оплаты</string>
+    <string name="no_select">отменить выбор</string>
+    <string name="tv_affirm">подтверждать</string>
+    <string name="tv_send_ok">Успешно отправлено</string>
+    <string name="tv_send_fail">Не удалось отправить</string>
+    <string name="tv_need_address">В этой валюте необходимо ввести адрес перевода. Заметка, пожалуйста, подтвердите!</string>
+    <string name="tv_message_deficiency">Информация неполная!</string>
+    <string name="Parse_error">Ошибка разбора</string>
+    <string name="no_choice">Не выбирай</string>
+    <string name="constract">Стабильный</string>
+    <string name="input_remark">Пожалуйста, введите примечания к выводу / Заметка</string>
+    <string name="security_settings">Настройки безопасности</string>
+    <string name="my_safety">Для обеспечения безопасности вашей учетной записи, пожалуйста, завершите аутентификацию настоящим именем перед торговыми операциями!</string>
+    <string name="open_access">Инструкции по открытию разрешений</string>
+    <string name="open_address_access">Как включить разрешение адресной книги мобильного телефона в контактах?</string>
+    <string name="shouldfee">Плата за обработку платежей, подлежащая уплате</string>
+    <string name="discountfee">Удержание платы за обслуживание</string>
+    <string name="realfee">Фактическая комиссия за оплату</string>
+    <string name="select_currency">Пожалуйста, выберите валюту</string>
+    <string name="discharged">Выпуск</string>
+    <string name="affirm_submit">подтвердить отправку</string>
+    <string name="no_free">Нет необязательного</string>
+    <string name="now_loading">загрузка ...</string>
+    <string name="loading_bottom">У меня есть чистая прибыль</string>
+    <string name="qr_code">QR код</string>
+    <string name="save_qr_code">Нажмите и удерживайте, чтобы напрямую сохранить QR-код в альбоме</string>
+    <string name="now_loading_center">Загрузка</string>
+    <string name="Permission_not_open">Разрешение не включено</string>
+    <string name="Permission_ok">Разрешите LIFE доступ к разрешениям адресной книги, вы можете получить лучший опыт.</string>
+    <string name="look_setting">Посмотрите, как это настроить</string>
+    <string name="share_posters">Поделиться постером</string>
+    <string name="posters">Пожалуйста, выберите плакат</string>
+    <string name="tv_one">Заказ</string>
+</resources>

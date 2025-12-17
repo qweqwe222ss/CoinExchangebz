@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="30dp">
+
+        <TextView
+            android:id="@+id/tvBuy"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingLeft="5dp"
+            android:text="@string/bid"
+            android:textColor="@color/primaryTextGray"
+            android:textSize="@dimen/sp_12" />
+
+        <TextView
+            android:id="@+id/tvBuyNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="10dp"
+            android:gravity="center"
+            android:text="@string/number"
+            android:textColor="@color/primaryTextGray"
+            android:textSize="@dimen/sp_12"
+            android:layout_toRightOf="@id/tvBuy"/>
+
+        <TextView
+            android:id="@+id/tvBuyPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="2dp"
+            android:gravity="center_vertical|end"
+            android:layout_alignParentEnd="true"
+            android:text="@string/price"
+            android:textColor="@color/typeGreen"
+            android:textSize="@dimen/sp_12" />
+
+
+        <ImageView
+            android:id="@+id/buyView"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:background="#2035DF7E"
+            android:visibility="visible" />
+
+</RelativeLayout>

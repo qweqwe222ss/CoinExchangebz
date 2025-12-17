@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="16097.3" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="16087"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="SecondHeader"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="SecondHeader">
+            <rect key="frame" x="0.0" y="0.0" width="389" height="69"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="9Gz-ut-VtB">
+                    <rect key="frame" x="0.0" y="68" width="194.5" height="1"/>
+                    <color key="backgroundColor" red="0.94901960784313721" green="0.65098039215686276" blue="0.19215686274509802" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="G3o-aF-4JV"/>
+                        <constraint firstAttribute="width" constant="194.5" id="mCN-cF-Qmv"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jjv-U7-iKb">
+                    <rect key="frame" x="194.5" y="68" width="194.5" height="1"/>
+                    <color key="backgroundColor" red="0.94901960784313721" green="0.65098039215686276" blue="0.19215686274509802" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="194.5" id="0cy-8S-Kdx"/>
+                        <constraint firstAttribute="height" constant="1" id="b83-3z-4pD"/>
+                    </constraints>
+                </view>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PQJ-25-dLA">
+                    <rect key="frame" x="0.0" y="19.5" width="194.5" height="30"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                    <state key="normal" title=" 涨幅榜">
+                        <color key="titleColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <state key="selected" image="zhuangfu">
+                        <color key="titleColor" red="0.94901960780000005" green="0.65098039220000004" blue="0.19215686269999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <connections>
+                        <action selector="upsender:" destination="iN0-l3-epB" eventType="touchUpInside" id="WXD-Vg-Vis"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hiz-4y-IXO" userLabel="跌幅榜">
+                    <rect key="frame" x="194.5" y="19.5" width="194.5" height="30"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                    <state key="normal" title=" 跌幅榜">
+                        <color key="titleColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <state key="selected" image="zhuangfu">
+                        <color key="titleColor" red="0.94901960780000005" green="0.65098039220000004" blue="0.19215686269999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <connections>
+                        <action selector="downsender:" destination="iN0-l3-epB" eventType="touchUpInside" id="qiu-nh-EwL"/>
+                    </connections>
+                </button>
+            </subviews>
+            <color key="backgroundColor" red="0.12156862745098039" green="0.15686274509803921" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="jjv-U7-iKb" secondAttribute="bottom" id="2tM-7X-2dF"/>
+                <constraint firstItem="hiz-4y-IXO" firstAttribute="centerY" secondItem="PQJ-25-dLA" secondAttribute="centerY" id="3tc-lI-jHY"/>
+                <constraint firstItem="9Gz-ut-VtB" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="90l-Gn-512"/>
+                <constraint firstItem="hiz-4y-IXO" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="E0L-ix-6h1"/>
+                <constraint firstItem="PQJ-25-dLA" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="Zgd-u5-ZWm"/>
+                <constraint firstItem="9Gz-ut-VtB" firstAttribute="centerY" secondItem="jjv-U7-iKb" secondAttribute="centerY" id="bxh-db-ute"/>
+                <constraint firstAttribute="bottom" secondItem="9Gz-ut-VtB" secondAttribute="bottom" id="cdz-dh-I8x"/>
+                <constraint firstItem="jjv-U7-iKb" firstAttribute="width" secondItem="9Gz-ut-VtB" secondAttribute="width" id="gYd-Mu-sUI"/>
+                <constraint firstAttribute="trailing" secondItem="hiz-4y-IXO" secondAttribute="trailing" id="imC-jD-A4b"/>
+                <constraint firstItem="hiz-4y-IXO" firstAttribute="width" secondItem="PQJ-25-dLA" secondAttribute="width" id="kxB-sK-vy5"/>
+                <constraint firstItem="hiz-4y-IXO" firstAttribute="leading" secondItem="PQJ-25-dLA" secondAttribute="trailing" id="qYE-y9-99G"/>
+                <constraint firstAttribute="trailing" secondItem="jjv-U7-iKb" secondAttribute="trailing" id="vDA-vT-OT0"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="downbutton" destination="hiz-4y-IXO" id="BpZ-j2-co2"/>
+                <outlet property="leftline" destination="9Gz-ut-VtB" id="JvH-Tb-ica"/>
+                <outlet property="rightline" destination="jjv-U7-iKb" id="8Ql-7g-sCg"/>
+                <outlet property="upbutton" destination="PQJ-25-dLA" id="Q41-Qn-GJG"/>
+            </connections>
+            <point key="canvasLocation" x="40.5" y="-24.5"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="zhuangfu" width="14" height="14"/>
+    </resources>
+</document>

@@ -1,0 +1,288 @@
+
+#user  nobody;
+worker_processes  2;
+
+#error_log  logs/error.log;
+#error_log  logs/error.log  notice;
+#error_log  logs/error.log  info;
+
+pid        logs/nginx.pid;
+
+
+events {
+    worker_connections  1024;
+}
+
+#监听socket端口
+stream{
+    upstream market_server{
+        hash $remote_addr consistent;
+        server localhost:28901;
+    }
+    server {
+        listen 28901;
+        proxy_pass market_server;
+    }
+
+    upstream otc_heart_server{
+        hash $remote_addr consistent;
+        server localhost:28902;
+    }
+    server {
+        listen 28902;
+        proxy_pass otc_heart_server;
+    }
+
+    upstream swap_server{
+        hash $remote_addr consistent;
+        server localhost:38901;
+    }
+    server {
+        listen 38901;
+        proxy_pass swap_server;
+    }
+
+    upstream option_server{
+        hash $remote_addr consistent;
+        server localhost:48901;
+    }
+    server {
+        listen 48901;
+        proxy_pass option_server;
+    }
+}
+
+http {
+    include       mime.types;
+    default_type  application/octet-stream;
+
+    #log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
+    #                  '$status $body_bytes_sent "$http_referer" '
+    #                  '"$http_user_agent" "$http_x_forwarded_for"';
+
+    #access_log  logs/access.log  main;
+
+    sendfile        on;
+    #tcp_nopush     on;
+
+    #keepalive_timeout  0;
+    keepalive_timeout  65;
+
+    #gzip  on;
+    server {
+        listen              80;
+        server_name         api.xxxx.com;
+        rewrite ^(.*)$ https://$host$1 permanent;
+        location / {
+            add_header 'Access-Control-Allow-Origin' '*' always;
+            proxy_pass      http://localhost:8801;
+
+            proxy_read_timeout 600;
+            proxy_set_header Host $http_host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Scheme $scheme;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "upgrade";
+            break;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+    }
+
+    server {
+        listen       80;
+        server_name  www.xxxx.com;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        rewrite ^(.*)$ https://$host$1 permanent;
+
+        location / {
+            root   /usr/local/hashcome/nginx/html;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+
+        location ~ .*.(eot|ttf|ttc|otf|eot|woff|woff2|svg)(.*) {
+            add_header Access-Control-Allow-Origin http://www.xxxx.com;
+        }
+
+        # redirect server error pages to the static page /50x.html
+        #
+        error_page   500 502 503 504  /50x.html;
+        location = /50x.html {
+            root   /usr/local/hashcome/nginx/html;
+        }
+    }
+
+    server {
+        listen       80;
+        server_name  admin.xxxx.com;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        #rewrite ^(.*)$ https://$host$1 permanent;
+
+        location / {
+            root   /usr/local/hashcome/nginx/admin;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+
+        location ~ .*.(eot|ttf|ttc|otf|eot|woff|woff2|svg)(.*) {
+            add_header Access-Control-Allow-Origin http://admin.xxxx.com;
+        }
+
+        # redirect server error pages to the static page /50x.html
+        #
+        error_page   500 502 503 504  /50x.html;
+        location = /50x.html {
+            root   /usr/local/hashcome/nginx/admin;
+        }
+    }
+    server {
+        listen       80;
+        server_name  agent.xxxx.com;
+
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        rewrite ^(.*)$ https://$host$1 permanent;
+
+        location / {
+            root   /usr/local/hashcome/nginx/agent;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+
+        location ~ .*.(eot|ttf|ttc|otf|eot|woff|woff2|svg)(.*) {
+            add_header Access-Control-Allow-Origin http://agent.xxxx.com;
+        }
+
+        # redirect server error pages to the static page /50x.html
+        #
+        error_page   500 502 503 504  /50x.html;
+        location = /50x.html {
+            root   /usr/local/hashcome/nginx/agent;
+        }
+    }
+    server {
+        listen       80;
+        server_name  xxxx.com;
+        rewrite ^(.*)$ https://$host$1 permanent;
+        #charset koi8-r;
+
+        #access_log  logs/host.access.log  main;
+
+        location / {
+            root   /usr/local/hashcome/nginx/html;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+        }
+
+        location ~ .*.(eot|ttf|ttc|otf|eot|woff|woff2|svg)(.*) {
+            add_header Access-Control-Allow-Origin http://www.xxxx.com;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+
+        # redirect server error pages to the static page /50x.html
+        #
+        error_page   500 502 503 504  /50x.html;
+        location = /50x.html {
+            root   /usr/local/hashcome/nginx/html;
+        }
+    }
+
+    server {
+        listen               443 ssl;
+        server_name          www.xxxx.com;
+        ssl                  on;
+        ssl_certificate      /etc/nginx/ssl/1_www.xxxx.com.pem;
+        ssl_certificate_key  /etc/nginx/ssl/2_www.xxxx.com.key;
+        ssl_session_cache    shared:SSL:1m;
+        ssl_session_timeout  5m;
+        ssl_protocols        TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers          ECDHE-RSA-AES128-GCM-SHA256:ECDHE:ECDH:AES:HIGH:!NULL:!aNULL:!MD5:!ADH:!RC4;
+        ssl_prefer_server_ciphers  on;
+        location / {
+            root   /usr/local/hashcome/nginx/html;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+    }
+
+    server {
+        listen               443 ssl;
+        server_name          xxxx.com;
+        ssl                  on;
+        ssl_certificate      /etc/nginx/ssl/1_www.xxxx.com.pem;
+        ssl_certificate_key  /etc/nginx/ssl/2_www.xxxx.com.key;
+        ssl_session_cache    shared:SSL:1m;
+        ssl_session_timeout  5m;
+        ssl_protocols        TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers          ECDHE-RSA-AES128-GCM-SHA256:ECDHE:ECDH:AES:HIGH:!NULL:!aNULL:!MD5:!ADH:!RC4;
+        ssl_prefer_server_ciphers  on;
+        location / {
+            root   /usr/local/hashcome/nginx/html;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+    }
+
+    server {
+        listen               443 ssl;
+        server_name          api.xxxx.com;
+        ssl                  on;
+        ssl_certificate      /etc/nginx/ssl/1_api.xxxx.com.pem;
+        ssl_certificate_key  /etc/nginx/ssl/2_api.xxxx.com.key;
+        ssl_session_cache    shared:SSL:1m;
+        ssl_session_timeout  5m;
+        ssl_protocols        TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers          ECDHE-RSA-AES128-GCM-SHA256:ECDHE:ECDH:AES:HIGH:!NULL:!aNULL:!MD5:!ADH:!RC4;
+        ssl_prefer_server_ciphers  on;
+        location / {
+            proxy_pass      http://localhost:8801;
+            proxy_set_header Host $http_host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Scheme $scheme;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "upgrade";
+            break;
+            gzip on;
+            gzip_http_version 1.1;
+            gzip_comp_level 3;
+            gzip_types text/plain application/json application/x-javascript application/css application/xml application/xml+rss text/javascript application/x-httpd-php image/jpeg image/gif image/png image/x-ms-bmp;
+        }
+    }
+
+}

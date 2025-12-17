@@ -1,0 +1,100 @@
+# ==========================================
+# 通用规则
+# ==========================================
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+
+# ==========================================
+# IDE - 只过滤用户特定的配置，保留项目配置
+# ==========================================
+# IntelliJ IDEA 用户特定文件
+**/.idea/workspace.xml
+**/.idea/tasks.xml
+**/.idea/usage.statistics.xml
+**/.idea/dictionaries/
+**/.idea/shelf/
+**/.idea/*.iws
+
+# Eclipse 用户特定文件
+*.swp
+*.swo
+
+# ==========================================
+# Java 项目 (backend, wallet-rpc, exchange-robot)
+# ==========================================
+# Maven 编译输出
+**/target/
+
+# Maven 临时文件
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Java 编译产物（一般在target里，双重保险）
+*.class
+hs_err_pid*
+
+# ==========================================
+# Node.js / Vue 项目 (admin-web, frontend-web, agent-web)
+# ==========================================
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.cache
+
+# Vue 环境变量（本地配置）
+.env.local
+.env.*.local
+
+# 打包后的dist目录（如果需要保留可注释掉）
+# **/dist/
+
+# ==========================================
+# Android (mobile-android)
+# ==========================================
+# Gradle
+mobile-android/.gradle/
+mobile-android/**/build/
+
+# Local configuration
+mobile-android/local.properties
+
+# APK 文件
+*.apk
+*.ap_
+
+# Android Studio captures
+mobile-android/captures/
+mobile-android/.cxx/
+
+# ==========================================
+# iOS (mobile-ios)
+# ==========================================
+# CocoaPods
+mobile-ios/Pods/
+mobile-ios/Podfile.lock
+
+# Xcode 用户数据
+**/*.xcuserstate
+**/xcuserdata/
+
+# Build 产物
+mobile-ios/DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
